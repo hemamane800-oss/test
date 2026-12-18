@@ -1,0 +1,535 @@
+@font-face {
+    font-family: 'Tajawal';
+    src: url('/fonts/lora-variable.woff2') format('woff2');
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@layer components {
+    /*
+     * Wider editorial column: content stretches to 1680px on large monitors
+     * with tight side gutters, so cards, grids, and editorial type get maximum
+     * room. Full-bleed surfaces (hero, footer band, newsletter) opt out by
+     * living outside `.section-container`.
+     */
+    .section-container {
+        @apply px-4 sm:px-4 lg:px-5 max-w-[1680px] mx-auto;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-family: var(--font-sans);
+    }
+
+    /* Scroll padding prevents focused elements from being hidden underneath the sticky header.
+     * Matches the header's measured height so keyboard navigation and anchor links scroll the
+     * target element clear of the header. (WCAG 2.1 SC 2.4.7 Focus Visible) */
+    html {
+        scroll-padding-top: var(--header-height, 145px);
+        scrollbar-gutter: stable;
+    }
+
+    @media (min-width: 64rem) {
+        html {
+            scroll-padding-top: var(--header-height, 105px);
+        }
+    }
+
+    /* Cursor pointer for all interactive elements */
+    button:not(:disabled),
+    [role="button"]:not([aria-disabled="true"]):not([data-disabled]),
+    [role="tab"]:not([aria-disabled="true"]):not([data-disabled]),
+    a[href],
+    select:not(:disabled),
+    input[type="button"]:not(:disabled),
+    input[type="submit"]:not(:disabled),
+    input[type="reset"]:not(:disabled),
+    input[type="date"]:not(:disabled),
+    input[type="datetime-local"]:not(:disabled),
+    input[type="month"]:not(:disabled),
+    input[type="time"]:not(:disabled),
+    input[type="week"]:not(:disabled),
+    input[type="color"]:not(:disabled),
+    input[type="file"]:not(:disabled),
+    summary {
+        cursor: pointer;
+    }
+
+    /* Summary element hover background - override canonical hover:bg-accent with 50% opacity */
+    summary:hover {
+        background-color: color-mix(in srgb, var(--accent) 50%, transparent);
+    }
+
+    /* Cursor not-allowed for disabled interactive elements */
+    button:disabled,
+    [role="button"][aria-disabled="true"],
+    [role="button"][data-disabled],
+    [role="tab"][aria-disabled="true"],
+    [role="tab"][data-disabled],
+    select:disabled,
+    input[type="button"]:disabled,
+    input[type="submit"]:disabled,
+    input[type="reset"]:disabled,
+    input[type="date"]:disabled,
+    input[type="datetime-local"]:disabled,
+    input[type="month"]:disabled,
+    input[type="time"]:disabled,
+    input[type="week"]:disabled,
+    input[type="color"]:disabled,
+    input[type="file"]:disabled {
+        cursor: not-allowed;
+    }
+}
+
+/* Cards are borderless by default (--ui-border-width: 0) with --ui-shadow:
+ * shadow-sm. But most Cards in account / auth / checkout / order-confirmation
+ * sections — plus the cart's desktop Order Summary — sit on white backgrounds
+ * and read better with a delineation border and no shadow. We restore the 1px
+ * border here AND drop the shadow for those surfaces. The cart summary is scoped
+ * via its unique [data-slot="order-summary"] wrapper so product tiles in the
+ * cart's recommendation/bonus rails stay borderless, and the mobile summary
+ * (outside the wrapper) stays borderless too. :where() keeps specificity low so
+ * per-card className overrides (e.g. [--ui-border-width:0px]) still win. */
+:where([data-testid="account-layout"]) [data-slot="card"],
+:where([data-section="auth"]) [data-slot="card"],
+:where([data-section="checkout"]) [data-slot="card"],
+:where([data-section="order-confirmation"]) [data-slot="card"],
+:where([data-slot="order-summary"]) [data-slot="card"] {
+    --ui-border-width: 1px;
+    --ui-shadow: none;
+}
+
+/* Surface rounding — softer than the global --ui-radius default so cards,
+ * popovers, dialogs, and dropdowns read as editorial paper insets rather
+ * than chip-sized corners. */
+[data-slot='card'],
+[data-slot='popover-content'],
+[data-slot='dialog-content'],
+[data-slot='alert-dialog-content'],
+[data-slot='dropdown-menu-content'],
+[data-slot='navigation-menu-content'],
+[data-slot='select-content'] {
+    --ui-radius: var(--radius-2xl);
+}
+
+/* Pills — badges, status chips read as full-pill geometry */
+[data-slot='badge'] {
+    --ui-radius: 9999px;
+}
+
+/* Checkboxes — the shared primitive carries `rounded-ui`, which resolves to
+ * --radius-xl (12px) in cosmetic. On a 16px box that near-circular corner
+ * reads as a radio button. The cosmetic design audit ("Checkmark comboboxes") calls
+ * for a subtle rounded-sm (4px) corner on every checkbox, so re-point
+ * --ui-radius here. Matches the 4px given to non-color swatches in
+ * tokens/swatch.css. */
+[data-slot='checkbox'] {
+    --ui-radius: var(--radius-sm);
+}
+
+/* Inputs and native-selects inside a dialog should sit on the dialog's
+ * white surface, not pick up the cosmetic --input cream tone. Cosmetic's
+ * --input is #ece0d8 (cream); against the white dialog Card it reads as a
+ * filled cream input. Use --bg-input-30 (#ffffff, defined in core.css) so
+ * the bg-transparent base of the Input/NativeSelect primitives renders
+ * white inside dialogs. */
+[data-slot='dialog-content'] [data-slot='input'],
+[data-slot='dialog-content'] [data-slot='native-select'] {
+    background-color: var(--bg-input-30);
+}
+
+/* Skeleton placeholders for the rounded card surfaces above match their
+ * eventual radius (1rem / --radius-2xl) so layout doesn't shift on hydrate. */
+[data-slot='skeleton'].is-card {
+    --ui-radius: var(--radius-2xl);
+}
+
+/* Editorial content tiles on the home page (Women / Men / Style For Real
+ * Life ContentCards) wrap the canonical Card primitive but should read as
+ * flat editorial surfaces — no drop shadow. Radius is intentionally left to
+ * the global --ui-radius default so the corners match every other surface.
+ *
+ * IMPORTANT: override --ui-shadow (the SOURCE token defined in core.css),
+ * not --shadow-ui (the Tailwind @theme inline bridge value from
+ * tailwind.css). The .shadow-ui utility resolves var(--ui-shadow)
+ * directly, so writing to the bridge var has no effect. The other
+ * :where() blocks in this file get the same right. */
+:where([data-section="home-content"]) [data-slot="card"] {
+    --ui-shadow: none;
+}
+
+/* Product tile uses the cream --card surface so it stands out a touch
+ * warmer than the page background. Shadow inherits the global --ui-shadow
+ * default (Tailwind v4 shadow-sm) — no deeper drop. */
+.product-card[data-slot="card"] {
+    background-color: var(--card);
+}
+
+/* PDP image gallery: apply rounded corners to main hero image */
+main[data-has-top-padding='true'] [data-gallery-hero] {
+    border-radius: var(--radius-2xl);
+}
+
+/* PDP image gallery: apply smaller rounded corners to thumbnail images */
+main[data-has-top-padding='true'] [data-gallery-thumbs] button {
+    border-radius: var(--radius-xl);
+}
+
+/* User Reviews attached-image thumbnails — the review-card photo buttons ship
+ * with no corner token, so they read as hard squares. Round them to the global
+ * --ui-radius so they track the storefront's shape token like the rest of the
+ * imagery (cart line-item thumbs do the same), per the cosmetic design audit. The review
+ * card is a plain <article>, not a card surface, so --ui-radius resolves to its
+ * default here (var(--radius-xl), 12px) rather than the 16px card override. The
+ * button has overflow-hidden, so rounding it clips the img; round the img too
+ * for the direct-render path. */
+[data-testid='review-card'] button:has(> img) {
+    border-radius: var(--ui-radius);
+}
+
+[data-testid='review-card'] button:has(> img) > img {
+    border-radius: var(--ui-radius);
+}
+
+/* Dialog galleries (quick-add modal, bonus-product modal) render the same
+ * ImageGallery as the PDP but inside a dialog — outside the
+ * main[data-has-top-padding] scope above — so they render square (audit #4,
+ * #6). Mirror the PDP radii here so the modal gallery matches the PDP.
+ *
+ * The gallery renders thumbnails in one of two layouts, each with its own
+ * seam: the grid layout emits [data-gallery-thumbs] (bonus-product modal), and
+ * the horizontal-strip layout emits [data-gallery-strip] (quick-add modal,
+ * which passes horizontalThumbnails). Round both so whichever layout a given
+ * dialog uses, its thumbnails match the hero. The hero (--radius-2xl) always
+ * renders; thumbnails take the smaller --radius-xl like the PDP. */
+[data-slot='dialog-content'] [data-gallery-hero] {
+    border-radius: var(--radius-2xl);
+}
+[data-slot='dialog-content'] [data-gallery-thumbs] button,
+[data-slot='dialog-content'] [data-gallery-strip] button {
+    border-radius: var(--radius-xl);
+}
+
+/* PDP express checkout container: warm cream surface + sage border for
+ * brand chrome. Shadow drops to none — the express-payments Card is
+ * explicitly `shadow-none`. The surface --radius-2xl is inherited from
+ * the surface rule above. */
+main[data-has-top-padding='true'] [data-testid='express-payments'] [data-slot='card'] {
+    --ui-shadow: none;
+    background-color: var(--express-checkout-bg);
+    border: 1px solid var(--express-checkout-border);
+}
+
+/* PDP product info cards (30 day returns, Estimated Delivery, etc.): inherit the
+ * global --ui-radius so their corners match every other rounded surface. */
+main[data-has-top-padding='true'] .border-order-border {
+    border-radius: var(--ui-radius);
+}
+
+/* By default, pad <main> by the fixed header's own height so non-hero
+ * pages (PDP, PLP, account, etc.) don't have their first content element
+ * hidden under the header. The headerless `_empty` layout (login, signup,
+ * password reset, maintenance, 404) renders no header, so it opts out via
+ * `data-layout="empty"` — otherwise it'd carry phantom top padding. */
+main:not([data-layout='empty']) {
+    /* Fallback so <main> reserves the fixed header's space in the SERVER-rendered
+     * HTML. Without it, `--header-height` is undefined until the header's mount
+     * effect measures it (header/index.tsx) and `padding-top: var(--header-height)`
+     * resolves to 0 at first paint — <main> renders flush to the top, then jumps
+     * down ~header-height after hydration (deterministic CLS ~0.23 on the PDP).
+     *
+     * The fallback is responsive because the header is: it carries a mobile-only
+     * search row (`lg:hidden`, header/index.tsx) so it measures ~145px below `lg`
+     * and ~105px at `lg`+. Match those so first paint reserves the right space at
+     * both widths; the mount effect then refines to the exact measured px (a
+     * sub-pixel correction). Keep these in sync with the header's layout. */
+    padding-top: var(--header-height, 145px);
+}
+
+@media (min-width: 64rem) {
+    main:not([data-layout='empty']) {
+        padding-top: var(--header-height, 105px);
+    }
+}
+
+/* Pages whose route handle declares `header.transparentOnLoad = true`
+ * (currently just the home page) opt OUT of the padding so the hero can
+ * bleed full-bleed behind the transparent header. Driven by a stable
+ * data attribute set by PageConfigManager from the route's transparency
+ * config (mount + transparency changes), NOT by the live
+ * `data-page-at-top` scroll state — that way the header
+ * transparent → opaque transition does NOT also trigger a layout shift
+ * on <main>'s padding. The header chrome alone fades; content stays put.
+ *
+ * This mirrors the `isHomepage ? undefined : padding` pattern in `_app.tsx`. */
+main[data-hero-bleed='true'] {
+    padding-top: 0;
+}
+
+/* PDP: add extra vertical spacing beyond header height.
+ *
+ * Scoped to `:not([data-hero-bleed='true'])` so hero-bleed always wins
+ * when both flags are set. The two flags come from independent effects in
+ * page-config-manager.tsx (`data-hero-bleed` from `transparentOnLoad`,
+ * `data-has-top-padding` from `hasTopPadding`) with no mutual exclusion in
+ * the component — today's routes set exactly one each (home=transparent,
+ * PDP=padding), but a future landing page wanting a transparent hero PLUS
+ * extra spacing would otherwise hit a same-specificity (0,1,1) tiebreak
+ * resolved purely by source order, silently getting `header-height + 2rem`
+ * instead of 0 and reopening the layout-shift gap. This guard pins the
+ * intended winner regardless of source order. */
+main[data-has-top-padding='true']:not([data-hero-bleed='true']) {
+    /* Same responsive header-height fallback as the base rule above (145px
+     * mobile; the `lg`+ 105px override is the @media block below — placed AFTER
+     * this rule so it wins by source order at same specificity) — keeps the
+     * PDP's `header-height + vertical-spacing` padding present at SSR so there's
+     * no post-hydration jump. */
+    padding-top: calc(var(--header-height, 145px) + var(--ui-vertical-spacing));
+}
+
+@media (min-width: 64rem) {
+    main[data-has-top-padding='true']:not([data-hero-bleed='true']) {
+        padding-top: calc(var(--header-height, 105px) + var(--ui-vertical-spacing));
+    }
+}
+
+/* At the 400% zoom proxy (viewport height <= 400px) the header drops to
+ * `position: static` (cosmetic header/index.tsx) so it can no longer obscure
+ * focused content (WCAG 2.4.11 Focus Not Obscured). A static header is back in
+ * normal flow and occupies its own space, so <main> must NOT also reserve the
+ * header's height on top of that. The fixed-header padding above would double
+ * the offset and push content down by a whole header height, reopening a gap at
+ * the top. Zero the reserved top padding (and the matching scroll padding, which
+ * only exists to clear a pinned header) at this breakpoint. Placed after the
+ * responsive rules above so it wins by source order when a viewport is both wide
+ * and short. */
+@media (max-height: 400px) {
+    html {
+        scroll-padding-top: 0;
+    }
+
+    main:not([data-layout='empty']) {
+        padding-top: 0;
+    }
+
+    main[data-has-top-padding='true']:not([data-hero-bleed='true']) {
+        padding-top: var(--ui-vertical-spacing);
+    }
+}
+
+/* Header logo: uses header-logo-color token (sage green on opaque, white on transparent) */
+.header-logo {
+    color: var(--header-logo-color);
+}
+
+/* Footer logo: always sage green */
+.footer-logo {
+    color: oklch(0.44 0.08 155); /* sage green - matches --primary */
+}
+
+/* Use primary-hover token for button hover state instead of opacity-based hover */
+[data-slot="button"][data-variant="default"]:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Express payment buttons: override primary-hover with explicit brand hover colors
+ * No !important needed — these rules are outside @layer so they naturally beat
+ * Tailwind's @layer utilities via cascade layer ordering (unlayered > utilities) */
+[data-testid='express-payments'] [data-slot='button']:hover {
+    background-color: unset;
+}
+
+/* Google Pay & Apple Pay: dark charcoal hover */
+[data-testid='express-payments'] [data-slot='button'].bg-foreground:hover {
+    background-color: var(--express-foreground-hover);
+}
+
+/* Amazon Pay: uses muted-hover (already defined in core tokens) */
+[data-testid='express-payments'] [data-slot='button'].bg-muted:hover {
+    background-color: var(--muted-hover);
+}
+
+/* PayPal: gold hover */
+[data-testid='express-payments'] [data-slot='button'][class*='paypal']:hover,
+[data-testid='express-payments'] [data-slot='button'][aria-label*='PayPal']:hover {
+    background-color: var(--paypal-gold-hover);
+}
+
+/* Venmo: darker blue hover */
+[data-testid='express-payments'] [data-slot='button'][class*='venmo']:hover,
+[data-testid='express-payments'] [data-slot='button'][aria-label*='Venmo']:hover {
+    background-color: var(--venmo-blue-hover);
+}
+
+/* Inventory message bullet: perfectly round */
+[data-slot='inventory-message'] > span[aria-hidden='true'] {
+    border-radius: 50%;
+}
+
+/* PDP product details: retain the structured list's rounded table treatment
+ * while the disclosure itself keeps the shared default appearance. */
+details:has(> div > [data-slot='spec-table']) > div [data-slot='spec-table'] > dl {
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+}
+
+details:has(> div > [data-slot='spec-table']) > div [data-slot='spec-table'] > dl > div {
+    padding-inline: 1rem;
+    padding-block: 0.75rem;
+}
+
+details:has(> div > [data-slot='spec-table']) > div [data-slot='spec-table'] > dl > div:last-child {
+    border-bottom-width: 0;
+}
+
+@media (max-width: 39.99rem) {
+    details:has(> div > [data-slot='spec-table']) > div [data-slot='spec-table'] > dl > div {
+        display: block;
+    }
+
+    details:has(> div > [data-slot='spec-table']) > div [data-slot='spec-table'] > dl dt {
+        width: auto;
+    }
+
+    details:has(> div > [data-slot='spec-table']) > div [data-slot='spec-table'] > dl dd {
+        margin-top: 0.25rem;
+        text-align: left;
+    }
+}
+
+/* Add bottom padding when product bottom bar is visible to prevent footer overlap */
+body:has([data-slot="product-bottom-bar"]:not(.translate-y-full)) {
+    padding-bottom: 88px;
+}
+
+/* Category page: filters-wrapper should be vertical on all screen sizes */
+[data-slot="filters-wrapper"] {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem; /* gap-3 */
+}
+
+/* Category page: quick-filters chips render as cream card-surface pills
+ * (rather than a bordered/outline chip). The shared QuickFilters component
+ * emits the structure + state hooks (`[data-slot="button"]`, `aria-pressed`);
+ * the chip *appearance* lives here so the component itself stays unforked.
+ * Inactive = card surface + accent text; active = primary fill +
+ * primary-foreground text. Radius inherits the global --ui-radius default
+ * so the chips round consistently with the rest of the storefront. */
+[data-slot="quick-filters"] [data-slot="button"] {
+    gap: 0.375rem; /* gap-1.5 — icon/label spacing inside the chip */
+    background-color: var(--card);
+    color: var(--accent-foreground);
+}
+
+[data-slot="quick-filters"] [data-slot="button"]:hover {
+    background-color: var(--muted-hover);
+}
+
+/* Active chip (selected cgid refinement): canonical sets aria-pressed="true". */
+[data-slot="quick-filters"] [data-slot="button"][aria-pressed="true"] {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+}
+
+/* Cart: delivery group (delivery count + cart items) sits on the warm cream
+ * card surface so it reads as a distinct panel against the page background,
+ * matching the rest of the cosmetic vertical's card chrome. Border color and
+ * radius match the order summary Card (var(--border), --radius-2xl) so the
+ * three cart panels read as one set. The canonical `border` utility supplies
+ * the 1px width; we only recolor it here. */
+[data-slot="cart-delivery-group"] {
+    background-color: var(--card);
+    border-color: var(--border);
+    border-radius: var(--radius-2xl);
+}
+
+/* Cart: bonus product rail mirrors the cart-items grid (66% / 1fr split) so
+ * the bonus carousel aligns under the cart items column rather than spanning
+ * the full editorial width. Uses the same utility string as the items grid in
+ * cart-content.tsx so the two stay in sync. */
+[data-slot="bonus-products-rail"] {
+    @apply grid grid-cols-1 lg:grid-cols-[66%_1fr] lg:gap-11;
+}
+
+/* The visible bonus panel is the <section> inside the rail wrapper (the wrapper
+ * itself is a transparent grid track). Match the delivery group + order summary
+ * surface: cream --card background, --border color, --radius-2xl. */
+[data-slot="bonus-products-rail"] > section {
+    background-color: var(--card);
+    border-color: var(--border);
+    border-radius: var(--radius-2xl);
+}
+
+/* Cart line-item product images: round the thumbnail corners to the global
+ * --ui-radius so they match the rest of the storefront's rounded surfaces.
+ * The wrapper already has overflow-hidden, so the radius clips the image. */
+[data-testid="sf-cart-container"] [data-slot="product-item-image"] {
+    border-radius: var(--ui-radius);
+}
+
+/* Bonus panel title: spread the promotion name (left) and the compact
+ * "selected/max" count (right) across the full width. The canonical <h3>
+ * renders both as inline spans; flexing it pushes the count to the far right
+ * (count text is overridden to "{{selected}}/{{max}}" in the cosmetic locale). */
+[data-slot="bonus-products-rail"] > section > h3 {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+/* Title span (left): its own flex row so the gift icon and the promotion text
+ * are flex items spaced by gap (gap-2 / 0.5rem). This is a nested flex inside
+ * the <h3> — the <h3>'s flex only spaces the title span from the count span. */
+[data-slot="bonus-products-rail"] > section > h3 > span:first-child {
+    display: inline-flex;
+    align-items: center; /* icon vertically centered against the title text */
+    gap: 0.5rem; /* gap-2 — icon ↔ title text */
+    font-size: var(--text-sm); /* text-sm — 0.875rem */
+    line-height: var(--text-sm--line-height); /* 1.25rem */
+}
+
+/* Count span (right): smaller than the title. */
+[data-slot="bonus-products-rail"] > section > h3 > span:last-child {
+    font-size: var(--text-xs); /* text-xs — 0.75rem */
+    line-height: var(--text-xs--line-height); /* 1rem */
+}
+
+/* Lucide `gift` icon before the promotion name (first flex item of the title
+ * span). Lucide ships icons as React components, not asset files, so the SVG
+ * node is inlined as a mask data URI — mask + background-color keeps it
+ * tintable (currentColor / card-foreground), which a `content: url(...)` image
+ * would not be. Path data mirrors lucide-react@0.544 `gift`; bump it if the
+ * dependency changes. */
+[data-slot="bonus-products-rail"] > section > h3 > span:first-child::before {
+    content: "";
+    display: inline-block;
+    flex-shrink: 0;
+    width: 1rem; /* size-4 */
+    height: 1rem;
+    background-color: currentColor; /* matches the title text color (card-foreground) */
+    -webkit-mask: var(--icon-gift) center / contain no-repeat;
+    mask: var(--icon-gift) center / contain no-repeat;
+}
+
+/* Once the promotion's max bonus products are selected (the component sets `data-max-reached` on the
+ * <section>), swap the gift callout for the lucide `sparkles` icon — a celebratory cue that the offer is
+ * fulfilled. Only the mask image changes; size/tint inherit from the rule above. */
+[data-slot="bonus-products-rail"] > section[data-max-reached] > h3 > span:first-child::before {
+    -webkit-mask: var(--icon-sparkles) center / contain no-repeat;
+    mask: var(--icon-sparkles) center / contain no-repeat;
+}
+
+/* Category page: filters button badge should be circular */
+[data-slot="filters-wrapper"] [data-slot="badge"] {
+    border-radius: 50%;
+}

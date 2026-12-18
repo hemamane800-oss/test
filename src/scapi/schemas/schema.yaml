@@ -1,0 +1,236 @@
+openapi: 3.0.0
+info:
+  title: Makhazen OTP and Phone Registration API
+  version: 1.0.0
+  description: Requests and validates one-time passcodes, creates phone-login customer profiles, and saves signup preferences.
+components:
+  securitySchemes:
+    ShopperToken:
+      type: oauth2
+      flows:
+        clientCredentials:
+          tokenUrl: https://{shortCode}.api.commercecloud.salesforce.com/shopper/auth/v1/organizations/{organizationId}/oauth2/token
+          scopes:
+            c_otp: Request and validate OTP challenges, register phone-login customers, and save signup preferences.
+  parameters:
+    siteId:
+      name: siteId
+      in: query
+      required: true
+      schema:
+        type: string
+        minLength: 1
+  schemas:
+    OtpChannel:
+      type: string
+      enum:
+        - email
+        - phone
+    SendOtpRequest:
+      type: object
+      required:
+        - channel
+        - recipient
+      properties:
+        channel:
+          $ref: '#/components/schemas/OtpChannel'
+        recipient:
+          type: string
+          minLength: 3
+          maxLength: 254
+    SendOtpResponse:
+      type: object
+      required:
+        - success
+        - expiresInSeconds
+      properties:
+        success:
+          type: boolean
+        expiresInSeconds:
+          type: integer
+    ValidateOtpRequest:
+      type: object
+      required:
+        - channel
+        - recipient
+        - code
+      properties:
+        channel:
+          $ref: '#/components/schemas/OtpChannel'
+        recipient:
+          type: string
+          minLength: 3
+          maxLength: 254
+        code:
+          type: string
+          pattern: '^[0-9]{6}$'
+    ValidateOtpResponse:
+      type: object
+      required:
+        - success
+        - verified
+      properties:
+        success:
+          type: boolean
+        verified:
+          type: boolean
+    RegisterPhoneCustomerRequest:
+      type: object
+      required:
+        - phone
+        - code
+        - email
+        - firstName
+        - lastName
+        - acceptedTerms
+      properties:
+        phone:
+          type: string
+          pattern: '^\+[1-9]\d{6,14}$'
+        code:
+          type: string
+          pattern: '^[0-9]{6}$'
+        email:
+          type: string
+          format: email
+          maxLength: 254
+        firstName:
+          type: string
+          minLength: 1
+          maxLength: 100
+        lastName:
+          type: string
+          minLength: 1
+          maxLength: 100
+        acceptedTerms:
+          type: boolean
+          enum:
+            - true
+    RegisterPhoneCustomerResponse:
+      type: object
+      required:
+        - success
+        - accountCreated
+        - authenticated
+        - preferenceToken
+      properties:
+        success:
+          type: boolean
+        accountCreated:
+          type: boolean
+        authenticated:
+          type: boolean
+        preferenceToken:
+          type: string
+          pattern: '^[a-f0-9]{136}$'
+    UpdateSignupPreferencesRequest:
+      type: object
+      required:
+        - phone
+        - preferenceToken
+      properties:
+        phone:
+          type: string
+          pattern: '^\+[1-9]\d{6,14}$'
+        preferenceToken:
+          type: string
+          pattern: '^[a-f0-9]{136}$'
+        userPreference:
+          type: string
+          enum:
+            - her
+            - him
+        userPreferenceCategory:
+          type: string
+          maxLength: 256
+          description: JSON-encoded array of selected signup category identifiers.
+        skip:
+          type: boolean
+          description: Record an empty category selection when the popup is skipped.
+    UpdateSignupPreferencesResponse:
+      type: object
+      required:
+        - success
+      properties:
+        success:
+          type: boolean
+paths:
+  /send:
+    post:
+      operationId: sendOtp
+      summary: Generate and deliver an OTP to an email address or phone number.
+      parameters:
+        - $ref: '#/components/parameters/siteId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SendOtpRequest'
+      responses:
+        '200':
+          description: OTP generated, stored, and delivered.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SendOtpResponse'
+  /validate:
+    post:
+      operationId: validateOtp
+      summary: Validate and consume an OTP.
+      parameters:
+        - $ref: '#/components/parameters/siteId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ValidateOtpRequest'
+      responses:
+        '200':
+          description: OTP validation result.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidateOtpResponse'
+  /register-phone-customer:
+    post:
+      operationId: registerPhoneCustomer
+      summary: Verify a phone OTP, create a phone-login customer profile, and issue a signed preference token.
+      parameters:
+        - $ref: '#/components/parameters/siteId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RegisterPhoneCustomerRequest'
+      responses:
+        '200':
+          description: The customer profile was created; no storefront session was issued.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RegisterPhoneCustomerResponse'
+  /signup-preferences:
+    post:
+      operationId: updateSignupPreferences
+      summary: Save signup preferences using the time-limited signed token issued after phone registration.
+      parameters:
+        - $ref: '#/components/parameters/siteId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UpdateSignupPreferencesRequest'
+      responses:
+        '200':
+          description: Signup preferences were saved or an empty category selection was recorded.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UpdateSignupPreferencesResponse'
+security:
+  - ShopperToken:
+      - c_otp

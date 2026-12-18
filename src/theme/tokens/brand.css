@@ -1,0 +1,37 @@
+:root {
+    /* brand primary (e.g. Write a Review button) — sage */
+    --brand-primary: oklch(0.44 0.08 155);
+    --brand-primary-hover: oklch(0.36 0.065 155);
+
+    /* Brand neutrals — warm beige scale matching the cosmetic brand spec exactly */
+    --brand-black: oklch(0.2 0.015 78);
+    --brand-black-off: oklch(0.23 0.015 78);
+    --brand-black-charcoal: oklch(0.31 0.018 80);
+    --brand-white: oklch(0.995 0.005 90);
+    --brand-white-bone: oklch(0.985 0.012 90);
+    --brand-white-ivory: oklch(0.99 0.008 90);
+
+    /*
+     * Hero overlay scrims — brand-tinted gradients layered between a hero image and its text
+     * for WCAG 1.4.3 legibility. Defined per vertical (next to --brand-black/white so they
+     * travel together) rather than as a TS literal, so the geometry is brand-overridable and
+     * an omitted brand color can't silently collapse the whole scrim to `none`.
+     *   --hero-overlay-dark/-light : Hero's directional two-gradient treatment.
+     *   --hero-scrim               : the carousel slide's uniform floor (text can sit anywhere).
+     */
+    --hero-overlay-dark: linear-gradient(to top, color-mix(in oklch, var(--brand-black) 30%, transparent) 0%, transparent 100%),
+        linear-gradient(to right, color-mix(in oklch, var(--brand-black) 60%, transparent) 0%, color-mix(in oklch, var(--brand-black) 30%, transparent) 50%, transparent 100%);
+    --hero-overlay-light: linear-gradient(to top, color-mix(in oklch, var(--brand-white) 30%, transparent) 0%, transparent 100%),
+        linear-gradient(to right, color-mix(in oklch, var(--brand-white) 60%, transparent) 0%, color-mix(in oklch, var(--brand-white) 30%, transparent) 50%, transparent 100%);
+    --hero-scrim: color-mix(in oklch, var(--brand-black) 60%, transparent);
+    --brand-gray-50: oklch(0.985 0.012 92);
+    --brand-gray-100: oklch(0.965 0.015 90);
+    --brand-gray-200: oklch(0.92 0.02 89);
+    --brand-gray-300: oklch(0.86 0.02 88);
+    --brand-gray-400: oklch(0.73 0.02 86);
+    --brand-gray-500: oklch(0.61 0.02 85);
+    --brand-gray-600: oklch(0.49 0.022 84);
+    --brand-gray-700: oklch(0.4 0.02 82);
+    --brand-gray-800: oklch(0.31 0.018 80);
+    --brand-gray-900: oklch(0.23 0.015 78);
+}

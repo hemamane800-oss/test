@@ -1,0 +1,20 @@
+{
+    "contentComingSoon": "المحتوى قريبًا.",
+    "faq": {
+        "askAssistant": "اسأل المساعد",
+        "faqQuestionSendToAssistantAriaLabel": "افتح مساعد التسوق واسأله: {{question}}"
+    },
+    "returnsAndWarranty": {
+        "learnMore": "عرض السياسات",
+        "returnConditions": "شروط الإرجاع:",
+        "howToReturn": "طريقة الإرجاع:",
+        "note": "ملاحظة:",
+        "whatsCovered": "ما تشملها التغطية:",
+        "whatsNotCovered": "ما لا تشملها التغطية:",
+        "warrantyClaims": "مطالبات الضمان:",
+        "exchangeProcess": "آلية الاستبدال:",
+        "needHelp": "هل تحتاج إلى مساعدة؟",
+        "contactAt": "تواصل معنا عبر",
+        "orCall": "أو اتصل على"
+    }
+}

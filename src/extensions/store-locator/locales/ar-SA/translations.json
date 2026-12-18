@@ -1,0 +1,49 @@
+{
+    "footer": {
+        "links": {
+            "storeLocator": "محدد المتاجر"
+        }
+    },
+    "storeLocator": {
+        "title": "ابحث عن متجر",
+        "description": "ابحث عن المتاجر حسب الدولة والرمز البريدي أو استخدم موقعك الحالي.",
+        "form": {
+            "searchFormAriaLabel": "نموذج البحث عن متجر",
+            "countryLabel": "الدولة",
+            "selectCountry": "اختر دولة",
+            "selectCountryValidation": "يُرجى اختيار دولة.",
+            "postalCodeLabel": "الرمز البريدي",
+            "postalCodePlaceholder": "أدخل الرمز البريدي",
+            "postalCodeValidation": "أدخل الرمز البريدي.",
+            "findButton": "بحث",
+            "or": "أو",
+            "useMyLocationButton": "استخدم موقعي"
+        },
+        "trigger": {
+            "ariaLabel": "ابحث عن متجر",
+            "openAriaLabel": "افتح البحث عن متجر"
+        },
+        "sheet": {
+            "closeAriaLabel": "إغلاق محدد المتاجر"
+        },
+        "list": {
+            "geoError": "لاستخدام موقعك، فعّل مشاركة الموقع.",
+            "noResults": "عذرًا، لا توجد متاجر في هذه المنطقة.",
+            "statusInput": "عرض المتاجر ضمن {{distanceText}} من {{postal}} في {{countryName}}",
+            "statusLocation": "عرض المتاجر القريبة من موقعك",
+            "loadMoreButton": "تحميل المزيد",
+            "fetchError": "حدث خطأ. حاول مرة أخرى!"
+        },
+        "details": {
+            "phoneLabel": "الهاتف:",
+            "emailLabel": "البريد الإلكتروني:",
+            "storeDetailsTitle": "تفاصيل المتجر",
+            "storeHoursTitle": "ساعات عمل المتجر",
+            "distanceAway": "على بُعد {{distance}} {{unit}}"
+        },
+        "address": {
+            "multilineFormat": "{{address1}}\n{{city}}، {{stateCode}} {{postalCode}}",
+            "singleLineFormat": "{{address1}}، {{city}}، {{stateCode}} {{postalCode}}"
+        }
+    }
+}

@@ -1,0 +1,1159 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Header stories snapshot > CheckoutVariant story renders and matches snapshot 1`] = `
+<div
+  class="min-h-screen bg-background"
+>
+  <header
+    class="bg-header-background text-header-foreground border-b border-header-border sticky top-0 z-50 [@media(max-height:400px)]:static"
+    style="--header-height: 0px;"
+  >
+    <div
+      class="section-container"
+    >
+      <div
+        class="flex items-center h-16"
+      >
+        <a
+          class="flex-shrink-0 flex items-center"
+          data-testid="header-logo"
+          href="/RefArchGlobal/en-GB/"
+        >
+          <svg
+            aria-label="Makhazen-Alenayah"
+            class="header-logo h-10 lg:h-14 w-auto transition-colors duration-300 ease-out"
+            preserveAspectRatio="xMidYMid meet"
+            role="img"
+            viewBox="0 0 70 14"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M0.6 10V9.2C0.8 9.2 0.9 9.2 1.1 9.1C1.2 9.1 1.3 9 1.3 8.9C1.4 8.7 1.5 8.5 1.5 8.2V3.6C1.5 3.4 1.5 3.1 1.5 2.9C1.5 2.7 1.5 2.6 1.5 2.5C1.4 2.5 1.2 2.5 1 2.5C0.8 2.5 0.7 2.5 0.6 2.5V1.6C1.2 1.6 1.7 1.6 2.3 1.6C2.8 1.6 3.4 1.6 3.9 1.6C4.9 1.6 5.6 1.7 6.2 2.1C6.8 2.5 7 3 7 3.8C7 4 6.9 4.2 6.8 4.4C6.7 4.7 6.5 4.9 6.2 5C6 5.2 5.6 5.3 5.3 5.5V5.5C6.1 5.6 6.7 5.9 7 6.3C7.4 6.7 7.6 7.1 7.6 7.6C7.6 8.1 7.5 8.6 7.2 8.9C7 9.3 6.6 9.6 6.2 9.7C5.7 9.9 5.2 10 4.7 10H0.6ZM3.1 9.1C3.3 9.1 3.4 9.1 3.6 9.1C3.7 9.1 3.8 9.1 3.9 9.1C4.1 9.1 4.2 9.1 4.3 9.1C4.8 9.1 5.2 9 5.4 8.7C5.6 8.4 5.7 8 5.7 7.6C5.7 7.2 5.6 6.9 5.5 6.7C5.3 6.5 5.1 6.3 4.9 6.3C4.7 6.2 4.4 6.1 4.2 6.1C4 6.1 3.8 6.1 3.6 6.1C3.5 6.1 3.4 6.1 3.2 6.1V8.1C3.2 8.3 3.2 8.5 3.2 8.7C3.2 8.9 3.2 9 3.1 9.1ZM3.2 5.3L3.8 5.3C4.2 5.3 4.4 5.2 4.6 5C4.8 4.9 4.9 4.7 5 4.5C5.1 4.2 5.2 4 5.2 3.7C5.2 3.3 5.1 3.1 5 2.9C4.8 2.7 4.7 2.6 4.5 2.5C4.3 2.4 4.1 2.4 3.9 2.4C3.8 2.4 3.6 2.4 3.5 2.5C3.4 2.5 3.4 2.6 3.3 2.8C3.2 2.9 3.2 3.1 3.2 3.4V5.3ZM11.3 10.2C10.7 10.2 10.2 10.1 9.7 9.8C9.3 9.5 8.9 9.2 8.7 8.7C8.4 8.2 8.3 7.7 8.3 7C8.3 6.5 8.4 5.9 8.7 5.4C8.9 5 9.3 4.6 9.7 4.3C10.2 4 10.7 3.8 11.3 3.8C11.6 3.8 12 3.9 12.3 4C12.6 4 12.9 4.2 13.2 4.4C13.4 4.6 13.6 4.9 13.8 5.3C13.9 5.7 14 6.2 14 6.8L10.1 6.8C10.1 7.3 10.1 7.7 10.2 8C10.3 8.4 10.5 8.6 10.8 8.8C11 9 11.3 9.1 11.8 9.1C11.9 9.1 12.1 9.1 12.3 9C12.5 9 12.7 8.9 12.9 8.8C13.1 8.6 13.3 8.4 13.5 8.2L14.1 8.7C13.8 9.1 13.5 9.4 13.1 9.7C12.8 9.9 12.5 10 12.2 10.1C11.8 10.2 11.5 10.2 11.3 10.2ZM10.1 6H12.3C12.3 5.7 12.3 5.4 12.2 5.2C12.1 5 12 4.9 11.9 4.8C11.7 4.7 11.6 4.6 11.4 4.6C11 4.6 10.7 4.8 10.5 5C10.3 5.3 10.2 5.6 10.1 6ZM18.2 10C18.2 9.9 18.2 9.8 18.2 9.7C18.2 9.6 18.2 9.6 18.2 9.4C17.9 9.7 17.6 9.9 17.3 10C17 10.1 16.7 10.2 16.4 10.2C15.9 10.2 15.5 10 15.2 9.7C14.9 9.4 14.8 9.1 14.8 8.6C14.8 8.2 14.8 7.9 15 7.6C15.2 7.3 15.5 7.1 15.8 7C16.1 6.8 16.5 6.6 16.9 6.6C17.3 6.5 17.7 6.4 18.1 6.4V5.8C18.1 5.6 18.1 5.4 18 5.2C18 5 17.9 4.9 17.8 4.8C17.6 4.7 17.5 4.7 17.2 4.7C17.1 4.7 16.9 4.7 16.8 4.8C16.6 4.8 16.5 4.9 16.4 5C16.5 5.1 16.5 5.2 16.5 5.2C16.6 5.3 16.6 5.4 16.6 5.5C16.6 5.6 16.5 5.8 16.4 6C16.2 6.1 16 6.2 15.8 6.2C15.5 6.2 15.3 6.1 15.2 6C15.1 5.8 15 5.6 15 5.4C15 5.1 15.1 4.8 15.4 4.6C15.6 4.3 15.9 4.1 16.3 4C16.7 3.9 17.1 3.8 17.5 3.8C18.3 3.8 18.8 4 19.2 4.4C19.6 4.7 19.8 5.3 19.8 6.1C19.8 6.4 19.8 6.6 19.8 6.8C19.8 7 19.8 7.2 19.8 7.4C19.8 7.6 19.8 7.8 19.8 8.1C19.8 8.2 19.8 8.3 19.7 8.5C19.7 8.7 19.7 8.9 19.7 9.1C19.8 9.1 20 9.1 20.1 9.1C20.3 9.1 20.4 9.1 20.5 9.1V10H18.2ZM18.1 7.2C17.9 7.3 17.7 7.3 17.5 7.4C17.3 7.4 17.1 7.5 16.9 7.6C16.8 7.7 16.7 7.8 16.6 7.9C16.5 8.1 16.5 8.2 16.5 8.4C16.5 8.6 16.5 8.8 16.7 8.9C16.8 9 17 9 17.1 9C17.3 9 17.5 9 17.7 8.9C17.8 8.8 18 8.7 18.1 8.6C18.1 8.5 18.1 8.4 18.1 8.4C18.1 8.3 18.1 8.2 18.1 8.1C18.1 8 18.1 7.8 18.1 7.7C18.1 7.5 18.1 7.4 18.1 7.2ZM23.7 10.2C23.2 10.2 22.8 10.1 22.5 9.9C22.2 9.7 22 9.4 21.9 9.1C21.7 8.7 21.7 8.2 21.7 7.5V6.2C21.7 6 21.7 5.9 21.7 5.7C21.7 5.5 21.7 5.3 21.7 5.1C21.6 5.1 21.4 5.1 21.2 5.1C21.1 5.1 21 5.1 20.9 5.2V4.2H21C21.5 4.2 21.9 4.2 22.2 4.1C22.4 4 22.6 4 22.7 3.9H23.4V7.6C23.4 8.1 23.4 8.5 23.6 8.7C23.7 9 23.9 9.1 24.2 9.1C24.4 9.1 24.6 9 24.8 8.9C25.1 8.8 25.2 8.7 25.4 8.5V6.2C25.4 6 25.4 5.9 25.4 5.7C25.4 5.5 25.4 5.3 25.4 5.1C25.3 5.1 25.1 5.1 25 5.1C24.8 5.1 24.7 5.1 24.6 5.2V4.2H24.9C25.2 4.2 25.6 4.2 25.9 4.1C26.2 4 26.3 4 26.4 3.9H27.1V8.1C27.1 8.2 27.1 8.3 27.1 8.5C27.1 8.7 27 8.9 27 9.1C27.2 9.1 27.3 9.1 27.5 9.1C27.6 9.1 27.7 9.1 27.8 9.1V10H25.5C25.5 9.9 25.5 9.8 25.5 9.7C25.5 9.6 25.5 9.5 25.5 9.4C25.2 9.6 24.9 9.8 24.7 9.9C24.4 10.1 24 10.2 23.7 10.2ZM30.9 10.2C30.7 10.2 30.5 10.2 30.2 10.1C30 10.1 29.8 9.9 29.6 9.8C29.5 9.6 29.3 9.4 29.2 9.1C29.1 8.8 29.1 8.4 29.1 7.9L29.1 5H28.3V4C28.5 4 28.7 3.9 29 3.7C29.2 3.6 29.4 3.4 29.6 3.1C29.7 2.9 29.8 2.6 29.9 2.3H30.8L30.8 4H32.3V4.9L30.8 5L30.8 7.9C30.8 8.1 30.8 8.3 30.8 8.5C30.9 8.6 30.9 8.8 31 8.9C31.1 9 31.3 9.1 31.5 9.1C31.6 9.1 31.8 9 31.9 9C32.1 8.9 32.4 8.7 32.6 8.4L33.2 8.9C32.9 9.2 32.7 9.5 32.5 9.6C32.3 9.8 32 9.9 31.8 10C31.6 10.1 31.4 10.2 31.3 10.2C31.1 10.2 31 10.2 30.9 10.2ZM34.8 13.3C34.5 13.3 34.2 13.2 34 13C33.8 12.8 33.7 12.6 33.7 12.3C33.7 12.1 33.8 11.9 33.9 11.7C34 11.5 34.2 11.4 34.5 11.4C34.6 11.4 34.8 11.5 34.9 11.6C35 11.7 35.1 11.9 35.1 12.1C35.1 12.1 35.1 12.2 35.1 12.2C35.1 12.2 35.1 12.2 35.1 12.3C35.1 12.3 35.1 12.3 35.1 12.3C35.2 12.2 35.3 12.2 35.4 12.1C35.5 12 35.5 11.8 35.6 11.6C35.7 11.5 35.8 11.3 35.9 11C36 10.8 36 10.6 36.1 10.3L34.2 6.5C34 6.1 33.8 5.7 33.8 5.5C33.7 5.3 33.6 5.1 33.6 4.9L33.1 4.9V4H36.1V4.8C35.8 4.8 35.6 4.9 35.6 5.1C35.5 5.3 35.6 5.5 35.7 5.7L36.9 8.4C36.9 8.2 37 7.9 37.2 7.4C37.3 7 37.4 6.5 37.6 6C37.7 5.9 37.7 5.8 37.7 5.6C37.8 5.5 37.9 5.4 37.9 5.2C38 5.1 38.1 5 38.1 4.9L37.4 4.9V4H39.6V4.8C39.3 4.8 39.1 5 39 5.2C38.8 5.5 38.6 5.8 38.5 6.1L37 10.4C36.8 11.1 36.6 11.6 36.4 12C36.2 12.4 36 12.8 35.7 13C35.5 13.2 35.2 13.3 34.8 13.3ZM49.8 10.1L45.9 5.2C45.8 5.1 45.7 4.9 45.6 4.8C45.5 4.6 45.4 4.5 45.3 4.3H45.2L45.3 8C45.3 8.2 45.3 8.5 45.3 8.7C45.2 8.9 45.2 9 45.2 9.1C45.3 9.1 45.5 9.1 45.7 9.1C45.9 9.1 46 9.1 46.1 9.1V10H43.4V9.2C43.6 9.2 43.7 9.2 43.8 9.1C44 9.1 44.1 9 44.1 8.9C44.2 8.7 44.2 8.5 44.2 8.2L44.2 3.6C44.2 3.4 44.2 3.1 44.2 2.9C44.2 2.7 44.2 2.6 44.3 2.5C44.1 2.5 44 2.5 43.8 2.5C43.6 2.5 43.4 2.5 43.3 2.5V1.6H45.2L48.9 6.2C49.1 6.5 49.3 6.7 49.4 6.9C49.5 7.1 49.6 7.2 49.7 7.4H49.8V3.6C49.8 3.4 49.8 3.1 49.8 2.9C49.8 2.7 49.8 2.6 49.8 2.5C49.7 2.5 49.5 2.5 49.3 2.5C49.1 2.5 49 2.5 48.9 2.5V1.6H51.6V2.4C51.5 2.4 51.3 2.4 51.2 2.5C51 2.5 50.9 2.6 50.9 2.7C50.8 2.9 50.8 3.1 50.8 3.4V10.1H49.8ZM55.1 10.2C54.5 10.2 54 10.1 53.5 9.8C53.1 9.5 52.7 9.2 52.5 8.7C52.2 8.2 52.1 7.7 52.1 7C52.1 6.5 52.2 5.9 52.5 5.4C52.7 5 53.1 4.6 53.5 4.3C54 4 54.5 3.8 55.1 3.8C55.5 3.8 55.8 3.9 56.1 4C56.4 4 56.7 4.2 57 4.4C57.2 4.6 57.4 4.9 57.6 5.3C57.8 5.7 57.8 6.2 57.8 6.8L53.9 6.8C53.9 7.3 53.9 7.7 54 8C54.2 8.4 54.3 8.6 54.6 8.8C54.8 9 55.2 9.1 55.6 9.1C55.7 9.1 55.9 9.1 56.1 9C56.3 9 56.5 8.9 56.7 8.8C57 8.6 57.2 8.4 57.3 8.2L57.9 8.7C57.6 9.1 57.3 9.4 57 9.7C56.6 9.9 56.3 10 56 10.1C55.7 10.2 55.4 10.2 55.1 10.2ZM54 6H56.2C56.2 5.7 56.1 5.4 56 5.2C55.9 5 55.8 4.9 55.7 4.8C55.5 4.7 55.4 4.6 55.2 4.6C54.8 4.6 54.6 4.8 54.4 5C54.2 5.3 54 5.6 54 6ZM58.7 10V9.2C58.8 9.2 59 9.1 59.1 8.9C59.3 8.8 59.4 8.6 59.6 8.5L60.6 7.3C60.5 7.1 60.4 6.9 60.2 6.8C60.1 6.6 60 6.5 59.9 6.3C59.7 6.2 59.6 6 59.5 5.9C59.4 5.8 59.2 5.6 59.1 5.4C58.9 5.2 58.8 5 58.8 4.9L58.5 4.9V4H61.1V4.8C60.9 4.8 60.8 4.8 60.8 5C60.8 5.1 60.9 5.3 61.1 5.4L61.6 6.1L62.1 5.5C62.2 5.4 62.3 5.3 62.4 5.2C62.5 5.1 62.6 5 62.7 4.9L62.1 4.9V4H64.2V4.8C64 4.8 63.9 4.9 63.8 5C63.6 5.1 63.5 5.2 63.4 5.3C63.2 5.4 63.1 5.6 63 5.7L62.2 6.7L63.6 8.3C63.7 8.5 63.8 8.6 63.9 8.7C64 8.8 64.1 9 64.2 9.1L64.6 9.1V10H61.7V9.2C62 9.2 62.1 9.2 62.1 9.1C62.2 8.9 62.1 8.8 62 8.6L61.2 7.9L60.7 8.6C60.6 8.6 60.5 8.7 60.4 8.8C60.3 9 60.2 9.1 60.1 9.1L60.7 9.1V10H58.7ZM67.6 10.2C67.4 10.2 67.2 10.2 67 10.1C66.7 10.1 66.5 9.9 66.4 9.8C66.2 9.6 66 9.4 65.9 9.1C65.8 8.8 65.8 8.4 65.8 7.9L65.8 5H65V4C65.2 4 65.5 3.9 65.7 3.7C65.9 3.6 66.1 3.4 66.3 3.1C66.5 2.9 66.6 2.6 66.6 2.3H67.5L67.5 4H69V4.9L67.5 5L67.5 7.9C67.5 8.1 67.5 8.3 67.5 8.5C67.6 8.6 67.7 8.8 67.8 8.9C67.9 9 68 9.1 68.2 9.1C68.3 9.1 68.5 9 68.7 9C68.9 8.9 69.1 8.7 69.3 8.4L69.9 8.9C69.7 9.2 69.4 9.5 69.2 9.6C69 9.8 68.8 9.9 68.5 10C68.3 10.1 68.1 10.2 68 10.2C67.8 10.2 67.7 10.2 67.6 10.2Z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+        <div
+          class="flex-1"
+        />
+        <button
+          aria-label="My cart, number of items: 0"
+          class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 relative cursor-pointer lg:has-[>svg]:px-4 has-[>svg]:px-1 hover:bg-transparent hover:opacity-50 transition-opacity"
+          data-size="default"
+          data-slot="button"
+          data-variant="ghost"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-shopping-cart size-5"
+            data-testid="shopping-cart-icon"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="8"
+              cy="21"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="21"
+              r="1"
+            />
+            <path
+              d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+`;
+
+exports[`Header stories snapshot > Default story renders and matches snapshot 1`] = `
+<div
+  class="min-h-screen bg-background"
+>
+  <header
+    class="bg-header-background text-header-foreground fixed top-0 left-0 right-0 z-50 [@media(max-height:400px)]:static border-b border-header-border transition-[background-color,border-color,color] duration-300 ease-out"
+    data-page-at-top="false"
+    style="--header-height: 0px;"
+  >
+    <div
+      class="section-container py-6"
+    >
+      <div
+        class="grid grid-cols-[1fr_auto_1fr] items-center gap-x-4"
+      >
+        <div
+          class="flex items-center justify-start gap-x-4 lg:gap-x-6"
+        >
+          <div
+            class="lg:hidden flex items-center"
+          >
+            <button
+              aria-expanded="false"
+              aria-label="Open menu"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 size-9 lg:hidden hover:bg-transparent hover:opacity-50 transition-opacity"
+              data-size="icon"
+              data-slot="button"
+              data-variant="ghost"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-menu size-5"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 5h16"
+                />
+                <path
+                  d="M4 12h16"
+                />
+                <path
+                  d="M4 19h16"
+                />
+              </svg>
+            </button>
+            <div
+              class="hidden lg:flex h-full w-full items-center"
+            />
+          </div>
+          <div
+            class="hidden lg:flex items-center"
+          >
+            <button
+              aria-expanded="false"
+              aria-label="Open menu"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 size-9 lg:hidden hover:bg-transparent hover:opacity-50 transition-opacity"
+              data-size="icon"
+              data-slot="button"
+              data-variant="ghost"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-menu size-5"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 5h16"
+                />
+                <path
+                  d="M4 12h16"
+                />
+                <path
+                  d="M4 19h16"
+                />
+              </svg>
+            </button>
+            <div
+              class="hidden lg:flex h-full w-full items-center"
+            />
+          </div>
+        </div>
+        <a
+          class="flex-shrink-0 flex items-center justify-self-center"
+          data-testid="header-logo"
+          href="/RefArchGlobal/en-GB/"
+        >
+          <svg
+            aria-label="Makhazen-Alenayah"
+            class="header-logo h-10 lg:h-14 w-auto transition-colors duration-300 ease-out"
+            preserveAspectRatio="xMidYMid meet"
+            role="img"
+            viewBox="0 0 70 14"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M0.6 10V9.2C0.8 9.2 0.9 9.2 1.1 9.1C1.2 9.1 1.3 9 1.3 8.9C1.4 8.7 1.5 8.5 1.5 8.2V3.6C1.5 3.4 1.5 3.1 1.5 2.9C1.5 2.7 1.5 2.6 1.5 2.5C1.4 2.5 1.2 2.5 1 2.5C0.8 2.5 0.7 2.5 0.6 2.5V1.6C1.2 1.6 1.7 1.6 2.3 1.6C2.8 1.6 3.4 1.6 3.9 1.6C4.9 1.6 5.6 1.7 6.2 2.1C6.8 2.5 7 3 7 3.8C7 4 6.9 4.2 6.8 4.4C6.7 4.7 6.5 4.9 6.2 5C6 5.2 5.6 5.3 5.3 5.5V5.5C6.1 5.6 6.7 5.9 7 6.3C7.4 6.7 7.6 7.1 7.6 7.6C7.6 8.1 7.5 8.6 7.2 8.9C7 9.3 6.6 9.6 6.2 9.7C5.7 9.9 5.2 10 4.7 10H0.6ZM3.1 9.1C3.3 9.1 3.4 9.1 3.6 9.1C3.7 9.1 3.8 9.1 3.9 9.1C4.1 9.1 4.2 9.1 4.3 9.1C4.8 9.1 5.2 9 5.4 8.7C5.6 8.4 5.7 8 5.7 7.6C5.7 7.2 5.6 6.9 5.5 6.7C5.3 6.5 5.1 6.3 4.9 6.3C4.7 6.2 4.4 6.1 4.2 6.1C4 6.1 3.8 6.1 3.6 6.1C3.5 6.1 3.4 6.1 3.2 6.1V8.1C3.2 8.3 3.2 8.5 3.2 8.7C3.2 8.9 3.2 9 3.1 9.1ZM3.2 5.3L3.8 5.3C4.2 5.3 4.4 5.2 4.6 5C4.8 4.9 4.9 4.7 5 4.5C5.1 4.2 5.2 4 5.2 3.7C5.2 3.3 5.1 3.1 5 2.9C4.8 2.7 4.7 2.6 4.5 2.5C4.3 2.4 4.1 2.4 3.9 2.4C3.8 2.4 3.6 2.4 3.5 2.5C3.4 2.5 3.4 2.6 3.3 2.8C3.2 2.9 3.2 3.1 3.2 3.4V5.3ZM11.3 10.2C10.7 10.2 10.2 10.1 9.7 9.8C9.3 9.5 8.9 9.2 8.7 8.7C8.4 8.2 8.3 7.7 8.3 7C8.3 6.5 8.4 5.9 8.7 5.4C8.9 5 9.3 4.6 9.7 4.3C10.2 4 10.7 3.8 11.3 3.8C11.6 3.8 12 3.9 12.3 4C12.6 4 12.9 4.2 13.2 4.4C13.4 4.6 13.6 4.9 13.8 5.3C13.9 5.7 14 6.2 14 6.8L10.1 6.8C10.1 7.3 10.1 7.7 10.2 8C10.3 8.4 10.5 8.6 10.8 8.8C11 9 11.3 9.1 11.8 9.1C11.9 9.1 12.1 9.1 12.3 9C12.5 9 12.7 8.9 12.9 8.8C13.1 8.6 13.3 8.4 13.5 8.2L14.1 8.7C13.8 9.1 13.5 9.4 13.1 9.7C12.8 9.9 12.5 10 12.2 10.1C11.8 10.2 11.5 10.2 11.3 10.2ZM10.1 6H12.3C12.3 5.7 12.3 5.4 12.2 5.2C12.1 5 12 4.9 11.9 4.8C11.7 4.7 11.6 4.6 11.4 4.6C11 4.6 10.7 4.8 10.5 5C10.3 5.3 10.2 5.6 10.1 6ZM18.2 10C18.2 9.9 18.2 9.8 18.2 9.7C18.2 9.6 18.2 9.6 18.2 9.4C17.9 9.7 17.6 9.9 17.3 10C17 10.1 16.7 10.2 16.4 10.2C15.9 10.2 15.5 10 15.2 9.7C14.9 9.4 14.8 9.1 14.8 8.6C14.8 8.2 14.8 7.9 15 7.6C15.2 7.3 15.5 7.1 15.8 7C16.1 6.8 16.5 6.6 16.9 6.6C17.3 6.5 17.7 6.4 18.1 6.4V5.8C18.1 5.6 18.1 5.4 18 5.2C18 5 17.9 4.9 17.8 4.8C17.6 4.7 17.5 4.7 17.2 4.7C17.1 4.7 16.9 4.7 16.8 4.8C16.6 4.8 16.5 4.9 16.4 5C16.5 5.1 16.5 5.2 16.5 5.2C16.6 5.3 16.6 5.4 16.6 5.5C16.6 5.6 16.5 5.8 16.4 6C16.2 6.1 16 6.2 15.8 6.2C15.5 6.2 15.3 6.1 15.2 6C15.1 5.8 15 5.6 15 5.4C15 5.1 15.1 4.8 15.4 4.6C15.6 4.3 15.9 4.1 16.3 4C16.7 3.9 17.1 3.8 17.5 3.8C18.3 3.8 18.8 4 19.2 4.4C19.6 4.7 19.8 5.3 19.8 6.1C19.8 6.4 19.8 6.6 19.8 6.8C19.8 7 19.8 7.2 19.8 7.4C19.8 7.6 19.8 7.8 19.8 8.1C19.8 8.2 19.8 8.3 19.7 8.5C19.7 8.7 19.7 8.9 19.7 9.1C19.8 9.1 20 9.1 20.1 9.1C20.3 9.1 20.4 9.1 20.5 9.1V10H18.2ZM18.1 7.2C17.9 7.3 17.7 7.3 17.5 7.4C17.3 7.4 17.1 7.5 16.9 7.6C16.8 7.7 16.7 7.8 16.6 7.9C16.5 8.1 16.5 8.2 16.5 8.4C16.5 8.6 16.5 8.8 16.7 8.9C16.8 9 17 9 17.1 9C17.3 9 17.5 9 17.7 8.9C17.8 8.8 18 8.7 18.1 8.6C18.1 8.5 18.1 8.4 18.1 8.4C18.1 8.3 18.1 8.2 18.1 8.1C18.1 8 18.1 7.8 18.1 7.7C18.1 7.5 18.1 7.4 18.1 7.2ZM23.7 10.2C23.2 10.2 22.8 10.1 22.5 9.9C22.2 9.7 22 9.4 21.9 9.1C21.7 8.7 21.7 8.2 21.7 7.5V6.2C21.7 6 21.7 5.9 21.7 5.7C21.7 5.5 21.7 5.3 21.7 5.1C21.6 5.1 21.4 5.1 21.2 5.1C21.1 5.1 21 5.1 20.9 5.2V4.2H21C21.5 4.2 21.9 4.2 22.2 4.1C22.4 4 22.6 4 22.7 3.9H23.4V7.6C23.4 8.1 23.4 8.5 23.6 8.7C23.7 9 23.9 9.1 24.2 9.1C24.4 9.1 24.6 9 24.8 8.9C25.1 8.8 25.2 8.7 25.4 8.5V6.2C25.4 6 25.4 5.9 25.4 5.7C25.4 5.5 25.4 5.3 25.4 5.1C25.3 5.1 25.1 5.1 25 5.1C24.8 5.1 24.7 5.1 24.6 5.2V4.2H24.9C25.2 4.2 25.6 4.2 25.9 4.1C26.2 4 26.3 4 26.4 3.9H27.1V8.1C27.1 8.2 27.1 8.3 27.1 8.5C27.1 8.7 27 8.9 27 9.1C27.2 9.1 27.3 9.1 27.5 9.1C27.6 9.1 27.7 9.1 27.8 9.1V10H25.5C25.5 9.9 25.5 9.8 25.5 9.7C25.5 9.6 25.5 9.5 25.5 9.4C25.2 9.6 24.9 9.8 24.7 9.9C24.4 10.1 24 10.2 23.7 10.2ZM30.9 10.2C30.7 10.2 30.5 10.2 30.2 10.1C30 10.1 29.8 9.9 29.6 9.8C29.5 9.6 29.3 9.4 29.2 9.1C29.1 8.8 29.1 8.4 29.1 7.9L29.1 5H28.3V4C28.5 4 28.7 3.9 29 3.7C29.2 3.6 29.4 3.4 29.6 3.1C29.7 2.9 29.8 2.6 29.9 2.3H30.8L30.8 4H32.3V4.9L30.8 5L30.8 7.9C30.8 8.1 30.8 8.3 30.8 8.5C30.9 8.6 30.9 8.8 31 8.9C31.1 9 31.3 9.1 31.5 9.1C31.6 9.1 31.8 9 31.9 9C32.1 8.9 32.4 8.7 32.6 8.4L33.2 8.9C32.9 9.2 32.7 9.5 32.5 9.6C32.3 9.8 32 9.9 31.8 10C31.6 10.1 31.4 10.2 31.3 10.2C31.1 10.2 31 10.2 30.9 10.2ZM34.8 13.3C34.5 13.3 34.2 13.2 34 13C33.8 12.8 33.7 12.6 33.7 12.3C33.7 12.1 33.8 11.9 33.9 11.7C34 11.5 34.2 11.4 34.5 11.4C34.6 11.4 34.8 11.5 34.9 11.6C35 11.7 35.1 11.9 35.1 12.1C35.1 12.1 35.1 12.2 35.1 12.2C35.1 12.2 35.1 12.2 35.1 12.3C35.1 12.3 35.1 12.3 35.1 12.3C35.2 12.2 35.3 12.2 35.4 12.1C35.5 12 35.5 11.8 35.6 11.6C35.7 11.5 35.8 11.3 35.9 11C36 10.8 36 10.6 36.1 10.3L34.2 6.5C34 6.1 33.8 5.7 33.8 5.5C33.7 5.3 33.6 5.1 33.6 4.9L33.1 4.9V4H36.1V4.8C35.8 4.8 35.6 4.9 35.6 5.1C35.5 5.3 35.6 5.5 35.7 5.7L36.9 8.4C36.9 8.2 37 7.9 37.2 7.4C37.3 7 37.4 6.5 37.6 6C37.7 5.9 37.7 5.8 37.7 5.6C37.8 5.5 37.9 5.4 37.9 5.2C38 5.1 38.1 5 38.1 4.9L37.4 4.9V4H39.6V4.8C39.3 4.8 39.1 5 39 5.2C38.8 5.5 38.6 5.8 38.5 6.1L37 10.4C36.8 11.1 36.6 11.6 36.4 12C36.2 12.4 36 12.8 35.7 13C35.5 13.2 35.2 13.3 34.8 13.3ZM49.8 10.1L45.9 5.2C45.8 5.1 45.7 4.9 45.6 4.8C45.5 4.6 45.4 4.5 45.3 4.3H45.2L45.3 8C45.3 8.2 45.3 8.5 45.3 8.7C45.2 8.9 45.2 9 45.2 9.1C45.3 9.1 45.5 9.1 45.7 9.1C45.9 9.1 46 9.1 46.1 9.1V10H43.4V9.2C43.6 9.2 43.7 9.2 43.8 9.1C44 9.1 44.1 9 44.1 8.9C44.2 8.7 44.2 8.5 44.2 8.2L44.2 3.6C44.2 3.4 44.2 3.1 44.2 2.9C44.2 2.7 44.2 2.6 44.3 2.5C44.1 2.5 44 2.5 43.8 2.5C43.6 2.5 43.4 2.5 43.3 2.5V1.6H45.2L48.9 6.2C49.1 6.5 49.3 6.7 49.4 6.9C49.5 7.1 49.6 7.2 49.7 7.4H49.8V3.6C49.8 3.4 49.8 3.1 49.8 2.9C49.8 2.7 49.8 2.6 49.8 2.5C49.7 2.5 49.5 2.5 49.3 2.5C49.1 2.5 49 2.5 48.9 2.5V1.6H51.6V2.4C51.5 2.4 51.3 2.4 51.2 2.5C51 2.5 50.9 2.6 50.9 2.7C50.8 2.9 50.8 3.1 50.8 3.4V10.1H49.8ZM55.1 10.2C54.5 10.2 54 10.1 53.5 9.8C53.1 9.5 52.7 9.2 52.5 8.7C52.2 8.2 52.1 7.7 52.1 7C52.1 6.5 52.2 5.9 52.5 5.4C52.7 5 53.1 4.6 53.5 4.3C54 4 54.5 3.8 55.1 3.8C55.5 3.8 55.8 3.9 56.1 4C56.4 4 56.7 4.2 57 4.4C57.2 4.6 57.4 4.9 57.6 5.3C57.8 5.7 57.8 6.2 57.8 6.8L53.9 6.8C53.9 7.3 53.9 7.7 54 8C54.2 8.4 54.3 8.6 54.6 8.8C54.8 9 55.2 9.1 55.6 9.1C55.7 9.1 55.9 9.1 56.1 9C56.3 9 56.5 8.9 56.7 8.8C57 8.6 57.2 8.4 57.3 8.2L57.9 8.7C57.6 9.1 57.3 9.4 57 9.7C56.6 9.9 56.3 10 56 10.1C55.7 10.2 55.4 10.2 55.1 10.2ZM54 6H56.2C56.2 5.7 56.1 5.4 56 5.2C55.9 5 55.8 4.9 55.7 4.8C55.5 4.7 55.4 4.6 55.2 4.6C54.8 4.6 54.6 4.8 54.4 5C54.2 5.3 54 5.6 54 6ZM58.7 10V9.2C58.8 9.2 59 9.1 59.1 8.9C59.3 8.8 59.4 8.6 59.6 8.5L60.6 7.3C60.5 7.1 60.4 6.9 60.2 6.8C60.1 6.6 60 6.5 59.9 6.3C59.7 6.2 59.6 6 59.5 5.9C59.4 5.8 59.2 5.6 59.1 5.4C58.9 5.2 58.8 5 58.8 4.9L58.5 4.9V4H61.1V4.8C60.9 4.8 60.8 4.8 60.8 5C60.8 5.1 60.9 5.3 61.1 5.4L61.6 6.1L62.1 5.5C62.2 5.4 62.3 5.3 62.4 5.2C62.5 5.1 62.6 5 62.7 4.9L62.1 4.9V4H64.2V4.8C64 4.8 63.9 4.9 63.8 5C63.6 5.1 63.5 5.2 63.4 5.3C63.2 5.4 63.1 5.6 63 5.7L62.2 6.7L63.6 8.3C63.7 8.5 63.8 8.6 63.9 8.7C64 8.8 64.1 9 64.2 9.1L64.6 9.1V10H61.7V9.2C62 9.2 62.1 9.2 62.1 9.1C62.2 8.9 62.1 8.8 62 8.6L61.2 7.9L60.7 8.6C60.6 8.6 60.5 8.7 60.4 8.8C60.3 9 60.2 9.1 60.1 9.1L60.7 9.1V10H58.7ZM67.6 10.2C67.4 10.2 67.2 10.2 67 10.1C66.7 10.1 66.5 9.9 66.4 9.8C66.2 9.6 66 9.4 65.9 9.1C65.8 8.8 65.8 8.4 65.8 7.9L65.8 5H65V4C65.2 4 65.5 3.9 65.7 3.7C65.9 3.6 66.1 3.4 66.3 3.1C66.5 2.9 66.6 2.6 66.6 2.3H67.5L67.5 4H69V4.9L67.5 5L67.5 7.9C67.5 8.1 67.5 8.3 67.5 8.5C67.6 8.6 67.7 8.8 67.8 8.9C67.9 9 68 9.1 68.2 9.1C68.3 9.1 68.5 9 68.7 9C68.9 8.9 69.1 8.7 69.3 8.4L69.9 8.9C69.7 9.2 69.4 9.5 69.2 9.6C69 9.8 68.8 9.9 68.5 10C68.3 10.1 68.1 10.2 68 10.2C67.8 10.2 67.7 10.2 67.6 10.2Z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+        <div
+          class="flex items-center justify-end gap-x-1 lg:gap-x-2"
+        >
+          <div
+            class="hidden lg:block"
+            data-testid="header-search-desktop"
+          >
+            <div
+              class="contents"
+            >
+              <form
+                class="relative z-10"
+              >
+                <div
+                  class="relative"
+                >
+                  <label
+                    class="sr-only"
+                    for="header-search-input-_r_0_"
+                  >
+                    Search
+                  </label>
+                  <input
+                    aria-autocomplete="list"
+                    aria-controls="radix-_r_1_"
+                    aria-expanded="false"
+                    aria-haspopup="dialog"
+                    class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input h-9 min-w-0 rounded-ui border bg-transparent px-3 py-1 text-base shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive w-full pl-10 focus-visible:border-header-foreground focus-visible:ring-1 focus-visible:ring-header-foreground"
+                    data-slot="popover-trigger"
+                    data-state="closed"
+                    data-testid="header-search"
+                    id="header-search-input-_r_0_"
+                    placeholder="Search"
+                    role="combobox"
+                    type="text"
+                  />
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2"
+                    fill="none"
+                    height="24"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m21 21-4.34-4.34"
+                    />
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="8"
+                    />
+                  </svg>
+                </div>
+              </form>
+            </div>
+          </div>
+          <button
+            aria-label="Find a Store"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 has-[>svg]:px-3 hover:bg-transparent hover:opacity-50 transition-opacity"
+            data-size="default"
+            data-slot="button"
+            data-variant="ghost"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-store size-6"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"
+              />
+              <path
+                d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
+              />
+              <path
+                d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"
+              />
+            </svg>
+          </button>
+          <button
+            aria-controls="radix-_r_2_"
+            aria-expanded="false"
+            aria-haspopup="dialog"
+            aria-label="Sign In"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 cursor-pointer lg:has-[>svg]:px-4 has-[>svg]:px-1 hover:bg-transparent hover:opacity-50 transition-opacity"
+            data-size="default"
+            data-slot="popover-trigger"
+            data-state="closed"
+            data-testid="user-account-trigger"
+            data-variant="ghost"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-log-in size-5"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m10 17 5-5-5-5"
+              />
+              <path
+                d="M15 12H3"
+              />
+              <path
+                d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"
+              />
+            </svg>
+          </button>
+          <button
+            aria-label="My cart, number of items: 0"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 relative cursor-pointer lg:has-[>svg]:px-4 has-[>svg]:px-1 hover:bg-transparent hover:opacity-50 transition-opacity"
+            data-size="default"
+            data-slot="button"
+            data-variant="ghost"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-shopping-cart size-5"
+              data-testid="shopping-cart-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="8"
+                cy="21"
+                r="1"
+              />
+              <circle
+                cx="19"
+                cy="21"
+                r="1"
+              />
+              <path
+                d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="pb-2 pt-3 lg:hidden"
+        data-testid="header-search-mobile"
+      >
+        <div
+          class="contents"
+        >
+          <form
+            class="relative z-10"
+          >
+            <div
+              class="relative"
+            >
+              <label
+                class="sr-only"
+                for="header-search-input-_r_3_"
+              >
+                Search
+              </label>
+              <input
+                aria-autocomplete="list"
+                aria-controls="radix-_r_4_"
+                aria-expanded="false"
+                aria-haspopup="dialog"
+                class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input h-9 min-w-0 rounded-ui border bg-transparent px-3 py-1 text-base shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive w-full pl-10 focus-visible:border-header-foreground focus-visible:ring-1 focus-visible:ring-header-foreground"
+                data-slot="popover-trigger"
+                data-state="closed"
+                data-testid="header-search"
+                id="header-search-input-_r_3_"
+                placeholder="Search"
+                role="combobox"
+                type="text"
+              />
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m21 21-4.34-4.34"
+                />
+                <circle
+                  cx="11"
+                  cy="11"
+                  r="8"
+                />
+              </svg>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+`;
+
+exports[`Header stories snapshot > MobileView story renders and matches snapshot 1`] = `
+<div
+  class="min-h-screen bg-background"
+>
+  <div
+    class="header-mobile-story"
+  >
+    <style>
+      
+                .header-mobile-story button.lg\\:hidden {
+                    display: inline-flex !important;
+                }
+                .header-mobile-story div.lg\\:hidden:not([aria-hidden]) {
+                    display: block !important;
+                }
+                .header-mobile-story [aria-hidden="true"].lg\\:hidden,
+                .header-mobile-story .hidden.lg\\:flex,
+                .header-mobile-story .hidden.lg\\:block {
+                    display: none !important;
+                }
+                .header-mobile-story [aria-hidden="false"].lg\\:hidden {
+                    display: block !important;
+                }
+            
+    </style>
+    <header
+      class="bg-header-background text-header-foreground fixed top-0 left-0 right-0 z-50 [@media(max-height:400px)]:static border-b border-header-border transition-[background-color,border-color,color] duration-300 ease-out"
+      data-page-at-top="false"
+      style="--header-height: 0px;"
+    >
+      <div
+        class="section-container py-6"
+      >
+        <div
+          class="grid grid-cols-[1fr_auto_1fr] items-center gap-x-4"
+        >
+          <div
+            class="flex items-center justify-start gap-x-4 lg:gap-x-6"
+          >
+            <div
+              class="lg:hidden flex items-center"
+            >
+              <button
+                aria-expanded="false"
+                aria-label="Open menu"
+                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 size-9 lg:hidden hover:bg-transparent hover:opacity-50 transition-opacity"
+                data-size="icon"
+                data-slot="button"
+                data-variant="ghost"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-menu size-5"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 5h16"
+                  />
+                  <path
+                    d="M4 12h16"
+                  />
+                  <path
+                    d="M4 19h16"
+                  />
+                </svg>
+              </button>
+              <div
+                class="hidden lg:flex h-full w-full items-center"
+              />
+            </div>
+            <div
+              class="hidden lg:flex items-center"
+            >
+              <button
+                aria-expanded="false"
+                aria-label="Open menu"
+                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 size-9 lg:hidden hover:bg-transparent hover:opacity-50 transition-opacity"
+                data-size="icon"
+                data-slot="button"
+                data-variant="ghost"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-menu size-5"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 5h16"
+                  />
+                  <path
+                    d="M4 12h16"
+                  />
+                  <path
+                    d="M4 19h16"
+                  />
+                </svg>
+              </button>
+              <div
+                class="hidden lg:flex h-full w-full items-center"
+              />
+            </div>
+          </div>
+          <a
+            class="flex-shrink-0 flex items-center justify-self-center"
+            data-testid="header-logo"
+            href="/RefArchGlobal/en-GB/"
+          >
+            <svg
+              aria-label="Makhazen-Alenayah"
+              class="header-logo h-10 lg:h-14 w-auto transition-colors duration-300 ease-out"
+              preserveAspectRatio="xMidYMid meet"
+              role="img"
+              viewBox="0 0 70 14"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M0.6 10V9.2C0.8 9.2 0.9 9.2 1.1 9.1C1.2 9.1 1.3 9 1.3 8.9C1.4 8.7 1.5 8.5 1.5 8.2V3.6C1.5 3.4 1.5 3.1 1.5 2.9C1.5 2.7 1.5 2.6 1.5 2.5C1.4 2.5 1.2 2.5 1 2.5C0.8 2.5 0.7 2.5 0.6 2.5V1.6C1.2 1.6 1.7 1.6 2.3 1.6C2.8 1.6 3.4 1.6 3.9 1.6C4.9 1.6 5.6 1.7 6.2 2.1C6.8 2.5 7 3 7 3.8C7 4 6.9 4.2 6.8 4.4C6.7 4.7 6.5 4.9 6.2 5C6 5.2 5.6 5.3 5.3 5.5V5.5C6.1 5.6 6.7 5.9 7 6.3C7.4 6.7 7.6 7.1 7.6 7.6C7.6 8.1 7.5 8.6 7.2 8.9C7 9.3 6.6 9.6 6.2 9.7C5.7 9.9 5.2 10 4.7 10H0.6ZM3.1 9.1C3.3 9.1 3.4 9.1 3.6 9.1C3.7 9.1 3.8 9.1 3.9 9.1C4.1 9.1 4.2 9.1 4.3 9.1C4.8 9.1 5.2 9 5.4 8.7C5.6 8.4 5.7 8 5.7 7.6C5.7 7.2 5.6 6.9 5.5 6.7C5.3 6.5 5.1 6.3 4.9 6.3C4.7 6.2 4.4 6.1 4.2 6.1C4 6.1 3.8 6.1 3.6 6.1C3.5 6.1 3.4 6.1 3.2 6.1V8.1C3.2 8.3 3.2 8.5 3.2 8.7C3.2 8.9 3.2 9 3.1 9.1ZM3.2 5.3L3.8 5.3C4.2 5.3 4.4 5.2 4.6 5C4.8 4.9 4.9 4.7 5 4.5C5.1 4.2 5.2 4 5.2 3.7C5.2 3.3 5.1 3.1 5 2.9C4.8 2.7 4.7 2.6 4.5 2.5C4.3 2.4 4.1 2.4 3.9 2.4C3.8 2.4 3.6 2.4 3.5 2.5C3.4 2.5 3.4 2.6 3.3 2.8C3.2 2.9 3.2 3.1 3.2 3.4V5.3ZM11.3 10.2C10.7 10.2 10.2 10.1 9.7 9.8C9.3 9.5 8.9 9.2 8.7 8.7C8.4 8.2 8.3 7.7 8.3 7C8.3 6.5 8.4 5.9 8.7 5.4C8.9 5 9.3 4.6 9.7 4.3C10.2 4 10.7 3.8 11.3 3.8C11.6 3.8 12 3.9 12.3 4C12.6 4 12.9 4.2 13.2 4.4C13.4 4.6 13.6 4.9 13.8 5.3C13.9 5.7 14 6.2 14 6.8L10.1 6.8C10.1 7.3 10.1 7.7 10.2 8C10.3 8.4 10.5 8.6 10.8 8.8C11 9 11.3 9.1 11.8 9.1C11.9 9.1 12.1 9.1 12.3 9C12.5 9 12.7 8.9 12.9 8.8C13.1 8.6 13.3 8.4 13.5 8.2L14.1 8.7C13.8 9.1 13.5 9.4 13.1 9.7C12.8 9.9 12.5 10 12.2 10.1C11.8 10.2 11.5 10.2 11.3 10.2ZM10.1 6H12.3C12.3 5.7 12.3 5.4 12.2 5.2C12.1 5 12 4.9 11.9 4.8C11.7 4.7 11.6 4.6 11.4 4.6C11 4.6 10.7 4.8 10.5 5C10.3 5.3 10.2 5.6 10.1 6ZM18.2 10C18.2 9.9 18.2 9.8 18.2 9.7C18.2 9.6 18.2 9.6 18.2 9.4C17.9 9.7 17.6 9.9 17.3 10C17 10.1 16.7 10.2 16.4 10.2C15.9 10.2 15.5 10 15.2 9.7C14.9 9.4 14.8 9.1 14.8 8.6C14.8 8.2 14.8 7.9 15 7.6C15.2 7.3 15.5 7.1 15.8 7C16.1 6.8 16.5 6.6 16.9 6.6C17.3 6.5 17.7 6.4 18.1 6.4V5.8C18.1 5.6 18.1 5.4 18 5.2C18 5 17.9 4.9 17.8 4.8C17.6 4.7 17.5 4.7 17.2 4.7C17.1 4.7 16.9 4.7 16.8 4.8C16.6 4.8 16.5 4.9 16.4 5C16.5 5.1 16.5 5.2 16.5 5.2C16.6 5.3 16.6 5.4 16.6 5.5C16.6 5.6 16.5 5.8 16.4 6C16.2 6.1 16 6.2 15.8 6.2C15.5 6.2 15.3 6.1 15.2 6C15.1 5.8 15 5.6 15 5.4C15 5.1 15.1 4.8 15.4 4.6C15.6 4.3 15.9 4.1 16.3 4C16.7 3.9 17.1 3.8 17.5 3.8C18.3 3.8 18.8 4 19.2 4.4C19.6 4.7 19.8 5.3 19.8 6.1C19.8 6.4 19.8 6.6 19.8 6.8C19.8 7 19.8 7.2 19.8 7.4C19.8 7.6 19.8 7.8 19.8 8.1C19.8 8.2 19.8 8.3 19.7 8.5C19.7 8.7 19.7 8.9 19.7 9.1C19.8 9.1 20 9.1 20.1 9.1C20.3 9.1 20.4 9.1 20.5 9.1V10H18.2ZM18.1 7.2C17.9 7.3 17.7 7.3 17.5 7.4C17.3 7.4 17.1 7.5 16.9 7.6C16.8 7.7 16.7 7.8 16.6 7.9C16.5 8.1 16.5 8.2 16.5 8.4C16.5 8.6 16.5 8.8 16.7 8.9C16.8 9 17 9 17.1 9C17.3 9 17.5 9 17.7 8.9C17.8 8.8 18 8.7 18.1 8.6C18.1 8.5 18.1 8.4 18.1 8.4C18.1 8.3 18.1 8.2 18.1 8.1C18.1 8 18.1 7.8 18.1 7.7C18.1 7.5 18.1 7.4 18.1 7.2ZM23.7 10.2C23.2 10.2 22.8 10.1 22.5 9.9C22.2 9.7 22 9.4 21.9 9.1C21.7 8.7 21.7 8.2 21.7 7.5V6.2C21.7 6 21.7 5.9 21.7 5.7C21.7 5.5 21.7 5.3 21.7 5.1C21.6 5.1 21.4 5.1 21.2 5.1C21.1 5.1 21 5.1 20.9 5.2V4.2H21C21.5 4.2 21.9 4.2 22.2 4.1C22.4 4 22.6 4 22.7 3.9H23.4V7.6C23.4 8.1 23.4 8.5 23.6 8.7C23.7 9 23.9 9.1 24.2 9.1C24.4 9.1 24.6 9 24.8 8.9C25.1 8.8 25.2 8.7 25.4 8.5V6.2C25.4 6 25.4 5.9 25.4 5.7C25.4 5.5 25.4 5.3 25.4 5.1C25.3 5.1 25.1 5.1 25 5.1C24.8 5.1 24.7 5.1 24.6 5.2V4.2H24.9C25.2 4.2 25.6 4.2 25.9 4.1C26.2 4 26.3 4 26.4 3.9H27.1V8.1C27.1 8.2 27.1 8.3 27.1 8.5C27.1 8.7 27 8.9 27 9.1C27.2 9.1 27.3 9.1 27.5 9.1C27.6 9.1 27.7 9.1 27.8 9.1V10H25.5C25.5 9.9 25.5 9.8 25.5 9.7C25.5 9.6 25.5 9.5 25.5 9.4C25.2 9.6 24.9 9.8 24.7 9.9C24.4 10.1 24 10.2 23.7 10.2ZM30.9 10.2C30.7 10.2 30.5 10.2 30.2 10.1C30 10.1 29.8 9.9 29.6 9.8C29.5 9.6 29.3 9.4 29.2 9.1C29.1 8.8 29.1 8.4 29.1 7.9L29.1 5H28.3V4C28.5 4 28.7 3.9 29 3.7C29.2 3.6 29.4 3.4 29.6 3.1C29.7 2.9 29.8 2.6 29.9 2.3H30.8L30.8 4H32.3V4.9L30.8 5L30.8 7.9C30.8 8.1 30.8 8.3 30.8 8.5C30.9 8.6 30.9 8.8 31 8.9C31.1 9 31.3 9.1 31.5 9.1C31.6 9.1 31.8 9 31.9 9C32.1 8.9 32.4 8.7 32.6 8.4L33.2 8.9C32.9 9.2 32.7 9.5 32.5 9.6C32.3 9.8 32 9.9 31.8 10C31.6 10.1 31.4 10.2 31.3 10.2C31.1 10.2 31 10.2 30.9 10.2ZM34.8 13.3C34.5 13.3 34.2 13.2 34 13C33.8 12.8 33.7 12.6 33.7 12.3C33.7 12.1 33.8 11.9 33.9 11.7C34 11.5 34.2 11.4 34.5 11.4C34.6 11.4 34.8 11.5 34.9 11.6C35 11.7 35.1 11.9 35.1 12.1C35.1 12.1 35.1 12.2 35.1 12.2C35.1 12.2 35.1 12.2 35.1 12.3C35.1 12.3 35.1 12.3 35.1 12.3C35.2 12.2 35.3 12.2 35.4 12.1C35.5 12 35.5 11.8 35.6 11.6C35.7 11.5 35.8 11.3 35.9 11C36 10.8 36 10.6 36.1 10.3L34.2 6.5C34 6.1 33.8 5.7 33.8 5.5C33.7 5.3 33.6 5.1 33.6 4.9L33.1 4.9V4H36.1V4.8C35.8 4.8 35.6 4.9 35.6 5.1C35.5 5.3 35.6 5.5 35.7 5.7L36.9 8.4C36.9 8.2 37 7.9 37.2 7.4C37.3 7 37.4 6.5 37.6 6C37.7 5.9 37.7 5.8 37.7 5.6C37.8 5.5 37.9 5.4 37.9 5.2C38 5.1 38.1 5 38.1 4.9L37.4 4.9V4H39.6V4.8C39.3 4.8 39.1 5 39 5.2C38.8 5.5 38.6 5.8 38.5 6.1L37 10.4C36.8 11.1 36.6 11.6 36.4 12C36.2 12.4 36 12.8 35.7 13C35.5 13.2 35.2 13.3 34.8 13.3ZM49.8 10.1L45.9 5.2C45.8 5.1 45.7 4.9 45.6 4.8C45.5 4.6 45.4 4.5 45.3 4.3H45.2L45.3 8C45.3 8.2 45.3 8.5 45.3 8.7C45.2 8.9 45.2 9 45.2 9.1C45.3 9.1 45.5 9.1 45.7 9.1C45.9 9.1 46 9.1 46.1 9.1V10H43.4V9.2C43.6 9.2 43.7 9.2 43.8 9.1C44 9.1 44.1 9 44.1 8.9C44.2 8.7 44.2 8.5 44.2 8.2L44.2 3.6C44.2 3.4 44.2 3.1 44.2 2.9C44.2 2.7 44.2 2.6 44.3 2.5C44.1 2.5 44 2.5 43.8 2.5C43.6 2.5 43.4 2.5 43.3 2.5V1.6H45.2L48.9 6.2C49.1 6.5 49.3 6.7 49.4 6.9C49.5 7.1 49.6 7.2 49.7 7.4H49.8V3.6C49.8 3.4 49.8 3.1 49.8 2.9C49.8 2.7 49.8 2.6 49.8 2.5C49.7 2.5 49.5 2.5 49.3 2.5C49.1 2.5 49 2.5 48.9 2.5V1.6H51.6V2.4C51.5 2.4 51.3 2.4 51.2 2.5C51 2.5 50.9 2.6 50.9 2.7C50.8 2.9 50.8 3.1 50.8 3.4V10.1H49.8ZM55.1 10.2C54.5 10.2 54 10.1 53.5 9.8C53.1 9.5 52.7 9.2 52.5 8.7C52.2 8.2 52.1 7.7 52.1 7C52.1 6.5 52.2 5.9 52.5 5.4C52.7 5 53.1 4.6 53.5 4.3C54 4 54.5 3.8 55.1 3.8C55.5 3.8 55.8 3.9 56.1 4C56.4 4 56.7 4.2 57 4.4C57.2 4.6 57.4 4.9 57.6 5.3C57.8 5.7 57.8 6.2 57.8 6.8L53.9 6.8C53.9 7.3 53.9 7.7 54 8C54.2 8.4 54.3 8.6 54.6 8.8C54.8 9 55.2 9.1 55.6 9.1C55.7 9.1 55.9 9.1 56.1 9C56.3 9 56.5 8.9 56.7 8.8C57 8.6 57.2 8.4 57.3 8.2L57.9 8.7C57.6 9.1 57.3 9.4 57 9.7C56.6 9.9 56.3 10 56 10.1C55.7 10.2 55.4 10.2 55.1 10.2ZM54 6H56.2C56.2 5.7 56.1 5.4 56 5.2C55.9 5 55.8 4.9 55.7 4.8C55.5 4.7 55.4 4.6 55.2 4.6C54.8 4.6 54.6 4.8 54.4 5C54.2 5.3 54 5.6 54 6ZM58.7 10V9.2C58.8 9.2 59 9.1 59.1 8.9C59.3 8.8 59.4 8.6 59.6 8.5L60.6 7.3C60.5 7.1 60.4 6.9 60.2 6.8C60.1 6.6 60 6.5 59.9 6.3C59.7 6.2 59.6 6 59.5 5.9C59.4 5.8 59.2 5.6 59.1 5.4C58.9 5.2 58.8 5 58.8 4.9L58.5 4.9V4H61.1V4.8C60.9 4.8 60.8 4.8 60.8 5C60.8 5.1 60.9 5.3 61.1 5.4L61.6 6.1L62.1 5.5C62.2 5.4 62.3 5.3 62.4 5.2C62.5 5.1 62.6 5 62.7 4.9L62.1 4.9V4H64.2V4.8C64 4.8 63.9 4.9 63.8 5C63.6 5.1 63.5 5.2 63.4 5.3C63.2 5.4 63.1 5.6 63 5.7L62.2 6.7L63.6 8.3C63.7 8.5 63.8 8.6 63.9 8.7C64 8.8 64.1 9 64.2 9.1L64.6 9.1V10H61.7V9.2C62 9.2 62.1 9.2 62.1 9.1C62.2 8.9 62.1 8.8 62 8.6L61.2 7.9L60.7 8.6C60.6 8.6 60.5 8.7 60.4 8.8C60.3 9 60.2 9.1 60.1 9.1L60.7 9.1V10H58.7ZM67.6 10.2C67.4 10.2 67.2 10.2 67 10.1C66.7 10.1 66.5 9.9 66.4 9.8C66.2 9.6 66 9.4 65.9 9.1C65.8 8.8 65.8 8.4 65.8 7.9L65.8 5H65V4C65.2 4 65.5 3.9 65.7 3.7C65.9 3.6 66.1 3.4 66.3 3.1C66.5 2.9 66.6 2.6 66.6 2.3H67.5L67.5 4H69V4.9L67.5 5L67.5 7.9C67.5 8.1 67.5 8.3 67.5 8.5C67.6 8.6 67.7 8.8 67.8 8.9C67.9 9 68 9.1 68.2 9.1C68.3 9.1 68.5 9 68.7 9C68.9 8.9 69.1 8.7 69.3 8.4L69.9 8.9C69.7 9.2 69.4 9.5 69.2 9.6C69 9.8 68.8 9.9 68.5 10C68.3 10.1 68.1 10.2 68 10.2C67.8 10.2 67.7 10.2 67.6 10.2Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+          <div
+            class="flex items-center justify-end gap-x-1 lg:gap-x-2"
+          >
+            <div
+              class="hidden lg:block"
+              data-testid="header-search-desktop"
+            >
+              <div
+                class="contents"
+              >
+                <form
+                  class="relative z-10"
+                >
+                  <div
+                    class="relative"
+                  >
+                    <label
+                      class="sr-only"
+                      for="header-search-input-_r_5_"
+                    >
+                      Search
+                    </label>
+                    <input
+                      aria-autocomplete="list"
+                      aria-controls="radix-_r_6_"
+                      aria-expanded="false"
+                      aria-haspopup="dialog"
+                      class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input h-9 min-w-0 rounded-ui border bg-transparent px-3 py-1 text-base shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive w-full pl-10 focus-visible:border-header-foreground focus-visible:ring-1 focus-visible:ring-header-foreground"
+                      data-slot="popover-trigger"
+                      data-state="closed"
+                      data-testid="header-search"
+                      id="header-search-input-_r_5_"
+                      placeholder="Search"
+                      role="combobox"
+                      type="text"
+                    />
+                    <svg
+                      aria-hidden="true"
+                      class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2"
+                      fill="none"
+                      height="24"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="m21 21-4.34-4.34"
+                      />
+                      <circle
+                        cx="11"
+                        cy="11"
+                        r="8"
+                      />
+                    </svg>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <button
+              aria-label="Find a Store"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 has-[>svg]:px-3 hover:bg-transparent hover:opacity-50 transition-opacity"
+              data-size="default"
+              data-slot="button"
+              data-variant="ghost"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-store size-6"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"
+                />
+                <path
+                  d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
+                />
+                <path
+                  d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"
+                />
+              </svg>
+            </button>
+            <button
+              aria-controls="radix-_r_7_"
+              aria-expanded="false"
+              aria-haspopup="dialog"
+              aria-label="Sign In"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 cursor-pointer lg:has-[>svg]:px-4 has-[>svg]:px-1 hover:bg-transparent hover:opacity-50 transition-opacity"
+              data-size="default"
+              data-slot="popover-trigger"
+              data-state="closed"
+              data-testid="user-account-trigger"
+              data-variant="ghost"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-log-in size-5"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m10 17 5-5-5-5"
+                />
+                <path
+                  d="M15 12H3"
+                />
+                <path
+                  d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"
+                />
+              </svg>
+            </button>
+            <button
+              aria-label="My cart, number of items: 0"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 relative cursor-pointer lg:has-[>svg]:px-4 has-[>svg]:px-1 hover:bg-transparent hover:opacity-50 transition-opacity"
+              data-size="default"
+              data-slot="button"
+              data-variant="ghost"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-shopping-cart size-5"
+                data-testid="shopping-cart-icon"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="8"
+                  cy="21"
+                  r="1"
+                />
+                <circle
+                  cx="19"
+                  cy="21"
+                  r="1"
+                />
+                <path
+                  d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div
+          class="pb-2 pt-3 lg:hidden"
+          data-testid="header-search-mobile"
+        >
+          <div
+            class="contents"
+          >
+            <form
+              class="relative z-10"
+            >
+              <div
+                class="relative"
+              >
+                <label
+                  class="sr-only"
+                  for="header-search-input-_r_8_"
+                >
+                  Search
+                </label>
+                <input
+                  aria-autocomplete="list"
+                  aria-controls="radix-_r_9_"
+                  aria-expanded="false"
+                  aria-haspopup="dialog"
+                  class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input h-9 min-w-0 rounded-ui border bg-transparent px-3 py-1 text-base shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive w-full pl-10 focus-visible:border-header-foreground focus-visible:ring-1 focus-visible:ring-header-foreground"
+                  data-slot="popover-trigger"
+                  data-state="closed"
+                  data-testid="header-search"
+                  id="header-search-input-_r_8_"
+                  placeholder="Search"
+                  role="combobox"
+                  type="text"
+                />
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m21 21-4.34-4.34"
+                  />
+                  <circle
+                    cx="11"
+                    cy="11"
+                    r="8"
+                  />
+                </svg>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+</div>
+`;
+
+exports[`Header stories snapshot > WithAnnouncementBanner story renders and matches snapshot 1`] = `
+<div
+  class="min-h-screen bg-background"
+>
+  <div
+    data-skip-action-logger="true"
+  >
+    <div
+      class="relative flex items-center gap-2 px-4 md:px-10 tracking-wide justify-center bg-primary text-primary-foreground py-3 text-sm"
+      role="status"
+    >
+      <p
+        class="text-center"
+      >
+        FREE WORLDWIDE SHIPPING from $90
+      </p>
+    </div>
+  </div>
+  <header
+    class="bg-header-background text-header-foreground fixed top-0 left-0 right-0 z-50 [@media(max-height:400px)]:static border-b border-header-border transition-[background-color,border-color,color] duration-300 ease-out"
+    data-page-at-top="false"
+    style="--header-height: 0px;"
+  >
+    <div
+      class="section-container py-6"
+    >
+      <div
+        class="grid grid-cols-[1fr_auto_1fr] items-center gap-x-4"
+      >
+        <div
+          class="flex items-center justify-start gap-x-4 lg:gap-x-6"
+        >
+          <div
+            class="lg:hidden flex items-center"
+          >
+            <button
+              aria-expanded="false"
+              aria-label="Open menu"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 size-9 lg:hidden hover:bg-transparent hover:opacity-50 transition-opacity"
+              data-size="icon"
+              data-slot="button"
+              data-variant="ghost"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-menu size-5"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 5h16"
+                />
+                <path
+                  d="M4 12h16"
+                />
+                <path
+                  d="M4 19h16"
+                />
+              </svg>
+            </button>
+            <div
+              class="hidden lg:flex h-full w-full items-center"
+            />
+          </div>
+          <div
+            class="hidden lg:flex items-center"
+          >
+            <button
+              aria-expanded="false"
+              aria-label="Open menu"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 size-9 lg:hidden hover:bg-transparent hover:opacity-50 transition-opacity"
+              data-size="icon"
+              data-slot="button"
+              data-variant="ghost"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-menu size-5"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 5h16"
+                />
+                <path
+                  d="M4 12h16"
+                />
+                <path
+                  d="M4 19h16"
+                />
+              </svg>
+            </button>
+            <div
+              class="hidden lg:flex h-full w-full items-center"
+            />
+          </div>
+        </div>
+        <a
+          class="flex-shrink-0 flex items-center justify-self-center"
+          data-testid="header-logo"
+          href="/RefArchGlobal/en-GB/"
+        >
+          <svg
+            aria-label="Makhazen-Alenayah"
+            class="header-logo h-10 lg:h-14 w-auto transition-colors duration-300 ease-out"
+            preserveAspectRatio="xMidYMid meet"
+            role="img"
+            viewBox="0 0 70 14"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M0.6 10V9.2C0.8 9.2 0.9 9.2 1.1 9.1C1.2 9.1 1.3 9 1.3 8.9C1.4 8.7 1.5 8.5 1.5 8.2V3.6C1.5 3.4 1.5 3.1 1.5 2.9C1.5 2.7 1.5 2.6 1.5 2.5C1.4 2.5 1.2 2.5 1 2.5C0.8 2.5 0.7 2.5 0.6 2.5V1.6C1.2 1.6 1.7 1.6 2.3 1.6C2.8 1.6 3.4 1.6 3.9 1.6C4.9 1.6 5.6 1.7 6.2 2.1C6.8 2.5 7 3 7 3.8C7 4 6.9 4.2 6.8 4.4C6.7 4.7 6.5 4.9 6.2 5C6 5.2 5.6 5.3 5.3 5.5V5.5C6.1 5.6 6.7 5.9 7 6.3C7.4 6.7 7.6 7.1 7.6 7.6C7.6 8.1 7.5 8.6 7.2 8.9C7 9.3 6.6 9.6 6.2 9.7C5.7 9.9 5.2 10 4.7 10H0.6ZM3.1 9.1C3.3 9.1 3.4 9.1 3.6 9.1C3.7 9.1 3.8 9.1 3.9 9.1C4.1 9.1 4.2 9.1 4.3 9.1C4.8 9.1 5.2 9 5.4 8.7C5.6 8.4 5.7 8 5.7 7.6C5.7 7.2 5.6 6.9 5.5 6.7C5.3 6.5 5.1 6.3 4.9 6.3C4.7 6.2 4.4 6.1 4.2 6.1C4 6.1 3.8 6.1 3.6 6.1C3.5 6.1 3.4 6.1 3.2 6.1V8.1C3.2 8.3 3.2 8.5 3.2 8.7C3.2 8.9 3.2 9 3.1 9.1ZM3.2 5.3L3.8 5.3C4.2 5.3 4.4 5.2 4.6 5C4.8 4.9 4.9 4.7 5 4.5C5.1 4.2 5.2 4 5.2 3.7C5.2 3.3 5.1 3.1 5 2.9C4.8 2.7 4.7 2.6 4.5 2.5C4.3 2.4 4.1 2.4 3.9 2.4C3.8 2.4 3.6 2.4 3.5 2.5C3.4 2.5 3.4 2.6 3.3 2.8C3.2 2.9 3.2 3.1 3.2 3.4V5.3ZM11.3 10.2C10.7 10.2 10.2 10.1 9.7 9.8C9.3 9.5 8.9 9.2 8.7 8.7C8.4 8.2 8.3 7.7 8.3 7C8.3 6.5 8.4 5.9 8.7 5.4C8.9 5 9.3 4.6 9.7 4.3C10.2 4 10.7 3.8 11.3 3.8C11.6 3.8 12 3.9 12.3 4C12.6 4 12.9 4.2 13.2 4.4C13.4 4.6 13.6 4.9 13.8 5.3C13.9 5.7 14 6.2 14 6.8L10.1 6.8C10.1 7.3 10.1 7.7 10.2 8C10.3 8.4 10.5 8.6 10.8 8.8C11 9 11.3 9.1 11.8 9.1C11.9 9.1 12.1 9.1 12.3 9C12.5 9 12.7 8.9 12.9 8.8C13.1 8.6 13.3 8.4 13.5 8.2L14.1 8.7C13.8 9.1 13.5 9.4 13.1 9.7C12.8 9.9 12.5 10 12.2 10.1C11.8 10.2 11.5 10.2 11.3 10.2ZM10.1 6H12.3C12.3 5.7 12.3 5.4 12.2 5.2C12.1 5 12 4.9 11.9 4.8C11.7 4.7 11.6 4.6 11.4 4.6C11 4.6 10.7 4.8 10.5 5C10.3 5.3 10.2 5.6 10.1 6ZM18.2 10C18.2 9.9 18.2 9.8 18.2 9.7C18.2 9.6 18.2 9.6 18.2 9.4C17.9 9.7 17.6 9.9 17.3 10C17 10.1 16.7 10.2 16.4 10.2C15.9 10.2 15.5 10 15.2 9.7C14.9 9.4 14.8 9.1 14.8 8.6C14.8 8.2 14.8 7.9 15 7.6C15.2 7.3 15.5 7.1 15.8 7C16.1 6.8 16.5 6.6 16.9 6.6C17.3 6.5 17.7 6.4 18.1 6.4V5.8C18.1 5.6 18.1 5.4 18 5.2C18 5 17.9 4.9 17.8 4.8C17.6 4.7 17.5 4.7 17.2 4.7C17.1 4.7 16.9 4.7 16.8 4.8C16.6 4.8 16.5 4.9 16.4 5C16.5 5.1 16.5 5.2 16.5 5.2C16.6 5.3 16.6 5.4 16.6 5.5C16.6 5.6 16.5 5.8 16.4 6C16.2 6.1 16 6.2 15.8 6.2C15.5 6.2 15.3 6.1 15.2 6C15.1 5.8 15 5.6 15 5.4C15 5.1 15.1 4.8 15.4 4.6C15.6 4.3 15.9 4.1 16.3 4C16.7 3.9 17.1 3.8 17.5 3.8C18.3 3.8 18.8 4 19.2 4.4C19.6 4.7 19.8 5.3 19.8 6.1C19.8 6.4 19.8 6.6 19.8 6.8C19.8 7 19.8 7.2 19.8 7.4C19.8 7.6 19.8 7.8 19.8 8.1C19.8 8.2 19.8 8.3 19.7 8.5C19.7 8.7 19.7 8.9 19.7 9.1C19.8 9.1 20 9.1 20.1 9.1C20.3 9.1 20.4 9.1 20.5 9.1V10H18.2ZM18.1 7.2C17.9 7.3 17.7 7.3 17.5 7.4C17.3 7.4 17.1 7.5 16.9 7.6C16.8 7.7 16.7 7.8 16.6 7.9C16.5 8.1 16.5 8.2 16.5 8.4C16.5 8.6 16.5 8.8 16.7 8.9C16.8 9 17 9 17.1 9C17.3 9 17.5 9 17.7 8.9C17.8 8.8 18 8.7 18.1 8.6C18.1 8.5 18.1 8.4 18.1 8.4C18.1 8.3 18.1 8.2 18.1 8.1C18.1 8 18.1 7.8 18.1 7.7C18.1 7.5 18.1 7.4 18.1 7.2ZM23.7 10.2C23.2 10.2 22.8 10.1 22.5 9.9C22.2 9.7 22 9.4 21.9 9.1C21.7 8.7 21.7 8.2 21.7 7.5V6.2C21.7 6 21.7 5.9 21.7 5.7C21.7 5.5 21.7 5.3 21.7 5.1C21.6 5.1 21.4 5.1 21.2 5.1C21.1 5.1 21 5.1 20.9 5.2V4.2H21C21.5 4.2 21.9 4.2 22.2 4.1C22.4 4 22.6 4 22.7 3.9H23.4V7.6C23.4 8.1 23.4 8.5 23.6 8.7C23.7 9 23.9 9.1 24.2 9.1C24.4 9.1 24.6 9 24.8 8.9C25.1 8.8 25.2 8.7 25.4 8.5V6.2C25.4 6 25.4 5.9 25.4 5.7C25.4 5.5 25.4 5.3 25.4 5.1C25.3 5.1 25.1 5.1 25 5.1C24.8 5.1 24.7 5.1 24.6 5.2V4.2H24.9C25.2 4.2 25.6 4.2 25.9 4.1C26.2 4 26.3 4 26.4 3.9H27.1V8.1C27.1 8.2 27.1 8.3 27.1 8.5C27.1 8.7 27 8.9 27 9.1C27.2 9.1 27.3 9.1 27.5 9.1C27.6 9.1 27.7 9.1 27.8 9.1V10H25.5C25.5 9.9 25.5 9.8 25.5 9.7C25.5 9.6 25.5 9.5 25.5 9.4C25.2 9.6 24.9 9.8 24.7 9.9C24.4 10.1 24 10.2 23.7 10.2ZM30.9 10.2C30.7 10.2 30.5 10.2 30.2 10.1C30 10.1 29.8 9.9 29.6 9.8C29.5 9.6 29.3 9.4 29.2 9.1C29.1 8.8 29.1 8.4 29.1 7.9L29.1 5H28.3V4C28.5 4 28.7 3.9 29 3.7C29.2 3.6 29.4 3.4 29.6 3.1C29.7 2.9 29.8 2.6 29.9 2.3H30.8L30.8 4H32.3V4.9L30.8 5L30.8 7.9C30.8 8.1 30.8 8.3 30.8 8.5C30.9 8.6 30.9 8.8 31 8.9C31.1 9 31.3 9.1 31.5 9.1C31.6 9.1 31.8 9 31.9 9C32.1 8.9 32.4 8.7 32.6 8.4L33.2 8.9C32.9 9.2 32.7 9.5 32.5 9.6C32.3 9.8 32 9.9 31.8 10C31.6 10.1 31.4 10.2 31.3 10.2C31.1 10.2 31 10.2 30.9 10.2ZM34.8 13.3C34.5 13.3 34.2 13.2 34 13C33.8 12.8 33.7 12.6 33.7 12.3C33.7 12.1 33.8 11.9 33.9 11.7C34 11.5 34.2 11.4 34.5 11.4C34.6 11.4 34.8 11.5 34.9 11.6C35 11.7 35.1 11.9 35.1 12.1C35.1 12.1 35.1 12.2 35.1 12.2C35.1 12.2 35.1 12.2 35.1 12.3C35.1 12.3 35.1 12.3 35.1 12.3C35.2 12.2 35.3 12.2 35.4 12.1C35.5 12 35.5 11.8 35.6 11.6C35.7 11.5 35.8 11.3 35.9 11C36 10.8 36 10.6 36.1 10.3L34.2 6.5C34 6.1 33.8 5.7 33.8 5.5C33.7 5.3 33.6 5.1 33.6 4.9L33.1 4.9V4H36.1V4.8C35.8 4.8 35.6 4.9 35.6 5.1C35.5 5.3 35.6 5.5 35.7 5.7L36.9 8.4C36.9 8.2 37 7.9 37.2 7.4C37.3 7 37.4 6.5 37.6 6C37.7 5.9 37.7 5.8 37.7 5.6C37.8 5.5 37.9 5.4 37.9 5.2C38 5.1 38.1 5 38.1 4.9L37.4 4.9V4H39.6V4.8C39.3 4.8 39.1 5 39 5.2C38.8 5.5 38.6 5.8 38.5 6.1L37 10.4C36.8 11.1 36.6 11.6 36.4 12C36.2 12.4 36 12.8 35.7 13C35.5 13.2 35.2 13.3 34.8 13.3ZM49.8 10.1L45.9 5.2C45.8 5.1 45.7 4.9 45.6 4.8C45.5 4.6 45.4 4.5 45.3 4.3H45.2L45.3 8C45.3 8.2 45.3 8.5 45.3 8.7C45.2 8.9 45.2 9 45.2 9.1C45.3 9.1 45.5 9.1 45.7 9.1C45.9 9.1 46 9.1 46.1 9.1V10H43.4V9.2C43.6 9.2 43.7 9.2 43.8 9.1C44 9.1 44.1 9 44.1 8.9C44.2 8.7 44.2 8.5 44.2 8.2L44.2 3.6C44.2 3.4 44.2 3.1 44.2 2.9C44.2 2.7 44.2 2.6 44.3 2.5C44.1 2.5 44 2.5 43.8 2.5C43.6 2.5 43.4 2.5 43.3 2.5V1.6H45.2L48.9 6.2C49.1 6.5 49.3 6.7 49.4 6.9C49.5 7.1 49.6 7.2 49.7 7.4H49.8V3.6C49.8 3.4 49.8 3.1 49.8 2.9C49.8 2.7 49.8 2.6 49.8 2.5C49.7 2.5 49.5 2.5 49.3 2.5C49.1 2.5 49 2.5 48.9 2.5V1.6H51.6V2.4C51.5 2.4 51.3 2.4 51.2 2.5C51 2.5 50.9 2.6 50.9 2.7C50.8 2.9 50.8 3.1 50.8 3.4V10.1H49.8ZM55.1 10.2C54.5 10.2 54 10.1 53.5 9.8C53.1 9.5 52.7 9.2 52.5 8.7C52.2 8.2 52.1 7.7 52.1 7C52.1 6.5 52.2 5.9 52.5 5.4C52.7 5 53.1 4.6 53.5 4.3C54 4 54.5 3.8 55.1 3.8C55.5 3.8 55.8 3.9 56.1 4C56.4 4 56.7 4.2 57 4.4C57.2 4.6 57.4 4.9 57.6 5.3C57.8 5.7 57.8 6.2 57.8 6.8L53.9 6.8C53.9 7.3 53.9 7.7 54 8C54.2 8.4 54.3 8.6 54.6 8.8C54.8 9 55.2 9.1 55.6 9.1C55.7 9.1 55.9 9.1 56.1 9C56.3 9 56.5 8.9 56.7 8.8C57 8.6 57.2 8.4 57.3 8.2L57.9 8.7C57.6 9.1 57.3 9.4 57 9.7C56.6 9.9 56.3 10 56 10.1C55.7 10.2 55.4 10.2 55.1 10.2ZM54 6H56.2C56.2 5.7 56.1 5.4 56 5.2C55.9 5 55.8 4.9 55.7 4.8C55.5 4.7 55.4 4.6 55.2 4.6C54.8 4.6 54.6 4.8 54.4 5C54.2 5.3 54 5.6 54 6ZM58.7 10V9.2C58.8 9.2 59 9.1 59.1 8.9C59.3 8.8 59.4 8.6 59.6 8.5L60.6 7.3C60.5 7.1 60.4 6.9 60.2 6.8C60.1 6.6 60 6.5 59.9 6.3C59.7 6.2 59.6 6 59.5 5.9C59.4 5.8 59.2 5.6 59.1 5.4C58.9 5.2 58.8 5 58.8 4.9L58.5 4.9V4H61.1V4.8C60.9 4.8 60.8 4.8 60.8 5C60.8 5.1 60.9 5.3 61.1 5.4L61.6 6.1L62.1 5.5C62.2 5.4 62.3 5.3 62.4 5.2C62.5 5.1 62.6 5 62.7 4.9L62.1 4.9V4H64.2V4.8C64 4.8 63.9 4.9 63.8 5C63.6 5.1 63.5 5.2 63.4 5.3C63.2 5.4 63.1 5.6 63 5.7L62.2 6.7L63.6 8.3C63.7 8.5 63.8 8.6 63.9 8.7C64 8.8 64.1 9 64.2 9.1L64.6 9.1V10H61.7V9.2C62 9.2 62.1 9.2 62.1 9.1C62.2 8.9 62.1 8.8 62 8.6L61.2 7.9L60.7 8.6C60.6 8.6 60.5 8.7 60.4 8.8C60.3 9 60.2 9.1 60.1 9.1L60.7 9.1V10H58.7ZM67.6 10.2C67.4 10.2 67.2 10.2 67 10.1C66.7 10.1 66.5 9.9 66.4 9.8C66.2 9.6 66 9.4 65.9 9.1C65.8 8.8 65.8 8.4 65.8 7.9L65.8 5H65V4C65.2 4 65.5 3.9 65.7 3.7C65.9 3.6 66.1 3.4 66.3 3.1C66.5 2.9 66.6 2.6 66.6 2.3H67.5L67.5 4H69V4.9L67.5 5L67.5 7.9C67.5 8.1 67.5 8.3 67.5 8.5C67.6 8.6 67.7 8.8 67.8 8.9C67.9 9 68 9.1 68.2 9.1C68.3 9.1 68.5 9 68.7 9C68.9 8.9 69.1 8.7 69.3 8.4L69.9 8.9C69.7 9.2 69.4 9.5 69.2 9.6C69 9.8 68.8 9.9 68.5 10C68.3 10.1 68.1 10.2 68 10.2C67.8 10.2 67.7 10.2 67.6 10.2Z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+        <div
+          class="flex items-center justify-end gap-x-1 lg:gap-x-2"
+        >
+          <div
+            class="hidden lg:block"
+            data-testid="header-search-desktop"
+          >
+            <div
+              class="contents"
+            >
+              <form
+                class="relative z-10"
+              >
+                <div
+                  class="relative"
+                >
+                  <label
+                    class="sr-only"
+                    for="header-search-input-_r_a_"
+                  >
+                    Search
+                  </label>
+                  <input
+                    aria-autocomplete="list"
+                    aria-controls="radix-_r_b_"
+                    aria-expanded="false"
+                    aria-haspopup="dialog"
+                    class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input h-9 min-w-0 rounded-ui border bg-transparent px-3 py-1 text-base shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive w-full pl-10 focus-visible:border-header-foreground focus-visible:ring-1 focus-visible:ring-header-foreground"
+                    data-slot="popover-trigger"
+                    data-state="closed"
+                    data-testid="header-search"
+                    id="header-search-input-_r_a_"
+                    placeholder="Search"
+                    role="combobox"
+                    type="text"
+                  />
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2"
+                    fill="none"
+                    height="24"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m21 21-4.34-4.34"
+                    />
+                    <circle
+                      cx="11"
+                      cy="11"
+                      r="8"
+                    />
+                  </svg>
+                </div>
+              </form>
+            </div>
+          </div>
+          <button
+            aria-label="Find a Store"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 has-[>svg]:px-3 hover:bg-transparent hover:opacity-50 transition-opacity"
+            data-size="default"
+            data-slot="button"
+            data-variant="ghost"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-store size-6"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"
+              />
+              <path
+                d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
+              />
+              <path
+                d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"
+              />
+            </svg>
+          </button>
+          <button
+            aria-controls="radix-_r_c_"
+            aria-expanded="false"
+            aria-haspopup="dialog"
+            aria-label="Sign In"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 cursor-pointer lg:has-[>svg]:px-4 has-[>svg]:px-1 hover:bg-transparent hover:opacity-50 transition-opacity"
+            data-size="default"
+            data-slot="popover-trigger"
+            data-state="closed"
+            data-testid="user-account-trigger"
+            data-variant="ghost"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-log-in size-5"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m10 17 5-5-5-5"
+              />
+              <path
+                d="M15 12H3"
+              />
+              <path
+                d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"
+              />
+            </svg>
+          </button>
+          <button
+            aria-label="My cart, number of items: 0"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:text-accent-foreground dark:hover:bg-accent/50 h-9 px-4 py-2 relative cursor-pointer lg:has-[>svg]:px-4 has-[>svg]:px-1 hover:bg-transparent hover:opacity-50 transition-opacity"
+            data-size="default"
+            data-slot="button"
+            data-variant="ghost"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-shopping-cart size-5"
+              data-testid="shopping-cart-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="8"
+                cy="21"
+                r="1"
+              />
+              <circle
+                cx="19"
+                cy="21"
+                r="1"
+              />
+              <path
+                d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="pb-2 pt-3 lg:hidden"
+        data-testid="header-search-mobile"
+      >
+        <div
+          class="contents"
+        >
+          <form
+            class="relative z-10"
+          >
+            <div
+              class="relative"
+            >
+              <label
+                class="sr-only"
+                for="header-search-input-_r_d_"
+              >
+                Search
+              </label>
+              <input
+                aria-autocomplete="list"
+                aria-controls="radix-_r_e_"
+                aria-expanded="false"
+                aria-haspopup="dialog"
+                class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input h-9 min-w-0 rounded-ui border bg-transparent px-3 py-1 text-base shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive w-full pl-10 focus-visible:border-header-foreground focus-visible:ring-1 focus-visible:ring-header-foreground"
+                data-slot="popover-trigger"
+                data-state="closed"
+                data-testid="header-search"
+                id="header-search-input-_r_d_"
+                placeholder="Search"
+                role="combobox"
+                type="text"
+              />
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m21 21-4.34-4.34"
+                />
+                <circle
+                  cx="11"
+                  cy="11"
+                  r="8"
+                />
+              </svg>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+`;

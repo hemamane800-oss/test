@@ -1,0 +1,35 @@
+{
+    "interestsPreferences": {
+        "title": "الاهتمامات والتفضيلات",
+        "description": "أضف اهتماماتك بالتصميم وأدر تفضيلات التسوق",
+        "successMessage": "تم تحديث اهتماماتك وتفضيلاتك.",
+        "errorMessage": "تعذّر التحديث. حاول مرة أخرى.",
+        "loadError": "تعذّر تحميل اهتماماتك وتفضيلاتك. يُرجى تحديث الصفحة والمحاولة مرة أخرى."
+    },
+    "interests": {
+        "title": "اهتماماتك",
+        "noneSelected": "لم يتم اختيار أي اهتمامات",
+        "addMore": "إضافة المزيد",
+        "addInterestsTitle": "أضف اهتماماتك"
+    },
+    "preferences": {
+        "noneSelected": "لم يتم اختيار أي شيء",
+        "addMore": "إضافة المزيد",
+        "dialogTitle": "اختر الخيارات",
+        "selectCategory": "اختر {{category}}"
+    },
+    "measures": {
+        "roomDimensionsLabel": "أبعاد الغرفة:",
+        "ceilingHeightLabel": "ارتفاع السقف:",
+        "noneProvided": "لم تُضف أي قياسات"
+    },
+    "size": {
+        "preferredSizeLabel": "مقاس المنتج المفضل:"
+    },
+    "common": {
+        "save": "حفظ",
+        "saving": "جارٍ الحفظ...",
+        "cancel": "إلغاء",
+        "edit": "تعديل"
+    }
+}

@@ -1,0 +1,117 @@
+:root {
+    /* core — cosmetic palette: warm cream surfaces + sage green primary */
+    --background: oklch(0.995 0.004 90);
+    --foreground: oklch(0.24 0.02 80);
+
+    --card: oklch(0.97 0.012 90);
+    --card-foreground: oklch(0.24 0.02 80);
+
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.24 0.02 80);
+
+    --primary: oklch(0.44 0.08 155);
+    --primary-foreground: oklch(0.99 0.006 92);
+    --primary-hover: oklch(0.36 0.065 155);
+
+    /* Cosmetic-only token: tertiary green (in-stock pills, shipping confirmed) */
+    --tertiary: oklch(0.55 0.09 155);
+    --tertiary-foreground: oklch(0.99 0.006 92);
+
+    --secondary: oklch(0.95 0.02 92);
+    --secondary-foreground: oklch(0.3 0.03 80);
+
+    --muted: oklch(0.955 0.018 88);
+    --muted-foreground: oklch(0.48 0.02 80);
+    --muted-hover: oklch(0.91 0.018 88);
+
+    --accent: oklch(0.92 0.02 89);
+    --accent-foreground: oklch(0.31 0.018 80);
+
+    /* Boundary tokens darkened to clear WCAG SC 1.4.11 (3:1) against the default
+       cream --background and --card surfaces. Written as hex (sRGB) to match the
+       fashion vertical's token format; ratios below are measured on --card. The
+       subtle/separator tier (3.33:1) can dip below 3:1 on darker panels such as
+       --accent and muted-hover; 1.4.11 exempts purely decorative dividers, and the
+       primary --border / --input tokens still clear 3:1 on the common surfaces. */
+    --border: #7c776a; /* 4.10:1 on --card */
+    --border-subtle: #8b8679; /* 3.33:1 on --card */
+    --border-primary: #8b8679; /* 3.33:1 on --card */
+    --input: #848074; /* 3.62:1 on --card */
+    --ring: oklch(0.47 0.07 155);
+
+    /* separator colors */
+    --separator: #8b8679; /* 3.33:1 on --card */
+    --separator-foreground: oklch(0.61 0.02 85);
+
+    /* rating colors */
+    --rating: #facc15;
+    --rating-foreground: #ffffff;
+
+    /* charts */
+    --chart-1: oklch(0.44 0.08 155);
+    --chart-2: oklch(0.38 0.07 155);
+    --chart-3: oklch(0.32 0.06 155);
+    --chart-4: oklch(0.26 0.05 155);
+    --chart-5: oklch(0.20 0.04 155);
+
+    /* focus states */
+    --focus: oklch(0.61 0.02 85 / 50%);
+    --destructive-focus: oklch(0.55 0.22 25 / 40%);
+
+    /* inputs background helpers */
+    --bg-input-30: oklch(1 0 0);
+    --bg-input-50: oklch(0.985 0.012 92);
+    --bg-input-80: oklch(0.95 0.02 92);
+    --dark-input: oklch(1 0 0 / 0);
+
+    /* generic opacity helpers */
+    --opacity-90: 10%;
+    --opacity-80: 20%;
+    --opacity-50: 50%;
+    --opacity-30: 70%;
+
+    /* shape tokens — round-everywhere default. Surface rounding (cards,
+       popovers) and badges get scoped overrides in base.css. --ui-radius /
+       --ui-shadow / --ui-border-width bridge into Tailwind's rounded-ui /
+       shadow-ui / border-ui utilities via tailwind.css.
+
+       --ui-border-width: 0 — Home / PLP / PDP Cards are borderless by default
+       (the home page doesn't even use Card primitives, so visually there's no
+       border anywhere). Pages where Cards sit on white backgrounds and need
+       delineation (account / auth / checkout / order confirmation) get 1px
+       restored via a :where() block in base.css. */
+    --ui-radius: var(--radius-xl);
+    /* --ui-shadow matches Tailwind v4's stock shadow-sm exactly (rgb(0 0 0 / 0.1)),
+       applied on every card surface that doesn't explicitly opt out. */
+    --ui-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --ui-border-width: 0;
+
+    /* spacing tokens — vertical rhythm */
+    --ui-vertical-spacing: 2rem; /* additional top spacing for page content areas */
+
+    /* express checkout container colors (PDP) */
+    --express-checkout-bg: #f8f5ed; /* rgb(248, 245, 237) - warm cream background */
+    --express-checkout-border: #d9dbc7; /* rgb(217, 219, 199) - soft sage border */
+
+    /* Lucide `gift` icon (lucide-react@0.544) as a mask data URI. Consumed via
+       `mask: var(--icon-gift)` so the shape can be tinted with background-color
+       (see base.css bonus-products-rail). Standard lucide wrapper: 24x24
+       viewBox, fill none, stroke-width 2, round caps/joins. Stroke is a literal
+       color (not currentColor, which doesn't resolve inside a mask). The shape's
+       alpha is the mask — the stroke color itself is never painted. */
+    --icon-gift: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg>');
+
+    /* Lucide `sparkles` icon (lucide-react@0.544) as a mask data URI. Same wrapper/mask conventions as
+       `--icon-gift`. Used to swap the bonus-panel title callout once the promotion's max is reached
+       (see base.css `section[data-max-reached]`). Bump the path data if the dependency changes. */
+    --icon-sparkles: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>');
+
+    [role="radio"]:not([data-labeled]) {
+        min-width: var(--swatch-pill-size);
+        min-height: var(--swatch-pill-size);
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}

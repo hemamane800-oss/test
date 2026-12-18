@@ -1,0 +1,71 @@
+{
+    "section": {
+        "heading": "تقييمات العملاء",
+        "loading": "جارٍ تحميل التقييمات...",
+        "loadError": "تعذّر تحميل التقييمات. يُرجى تحديث الصفحة والمحاولة مرة أخرى.",
+        "noReviewsForProduct": "لا توجد تقييمات لهذا المنتج.",
+        "noReviewsMatchFilters": "لا توجد تقييمات تطابق عوامل التصفية.",
+        "showingReviews": "عرض {{from}}-{{to}} من أصل {{total}} تقييم",
+        "subtitleOne": "تقييم واحد للمنتج {{productName}}",
+        "subtitleOther": "{{count}} تقييمات للمنتج {{productName}}",
+        "aiReviewSummary": "ملخص التقييمات بالذكاء الاصطناعي"
+    },
+    "filters": {
+        "filterBy": "تصفية حسب:",
+        "withPhotos": "تحتوي على صور",
+        "searchPlaceholder": "ابحث في التقييمات...",
+        "sortLabel": "ترتيب حسب:",
+        "sortMostRecent": "الأحدث",
+        "sortHighestRated": "الأعلى تقييمًا",
+        "sortLowestRated": "الأقل تقييمًا",
+        "sortMostHelpful": "الأكثر فائدة",
+        "activeFilterStars": "{{count}} نجوم",
+        "clearFilter": "مسح عوامل التصفية",
+        "filterByStars": "تصفية حسب {{count}} نجوم",
+        "clearStarFilter": "مسح تصفية {{count}} نجوم",
+        "clearPhotoFilter": "مسح تصفية الصور"
+    },
+    "card": {
+        "verifiedPurchase": "عملية شراء موثقة",
+        "helpful": "مفيد ({{count}})",
+        "helpfulNoCount": "مفيد",
+        "report": "إبلاغ",
+        "readMore": "قراءة المزيد",
+        "readLess": "عرض أقل",
+        "imageAlt": "صورة التقييم"
+    },
+    "rating": {
+        "starContainerAriaLabel": "{{rating}} من أصل {{total}} نجوم، {{count, number}} تقييم",
+        "ratingOutOfTotal": "{{rating}} من أصل {{total}}",
+        "ratingValue": "{{rating}}",
+        "basedOnReviews": "بناءً على {{count, number}} تقييم",
+        "ratingWithCount": "{{rating}} ({{count, number}})",
+        "viewAllReviews": "عرض جميع التقييمات",
+        "distributionAriaLabel": "{{rating}} نجوم: {{count, number}} من أصل {{totalReviews, number}} تقييم",
+        "distributionsAriaLabel": "توزيع التقييمات بالنجوم، إجمالي {{total, number}} تقييم",
+        "seeCustomerReviews": "عرض تقييمات العملاء >"
+    },
+    "writeReview": {
+        "buttonLabel": "اكتب تقييمًا",
+        "modalDescription": "نموذج كتابة تقييم",
+        "starRatingDistributionDescription": "تفاصيل توزيع التقييمات بالنجوم",
+        "submitting": "جارٍ الإرسال...",
+        "successMessage": "تم إرسال التقييم",
+        "errorMessage": "تعذّر إرسال التقييم. حاول مرة أخرى.",
+        "validation": {
+            "pleaseFixFollowing": "يُرجى تصحيح ما يلي:",
+            "ratingRequired": "يُرجى اختيار تقييم.",
+            "reviewRequired": "يُرجى تعبئة هذا الحقل.",
+            "reviewMinLength": "يجب ألا يقل تقييمك عن {{count}} أحرف",
+            "reviewMaxLength": "يُرجى إدخال {{count}} حرفًا كحد أقصى.",
+            "titleMaxLength": "يُرجى إدخال {{count}} حرفًا كحد أقصى."
+        },
+        "minCharactersHint": "الحد الأدنى {{count}} أحرف.",
+        "maxCharactersHint": "الحد الأقصى {{count}} حرفًا."
+    },
+    "orderLine": {
+        "rateAndReview": "قيّم واكتب مراجعة",
+        "reviewSubmitted": "تم إرسال التقييم",
+        "cta": "قيّم واكتب مراجعة"
+    }
+}

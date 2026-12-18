@@ -1,0 +1,42 @@
+{
+    "checkout": {
+        "addressForm": {
+            "addAddressTitle": "إضافة عنوان",
+            "firstNamePlaceholder": "الاسم الأول",
+            "lastNamePlaceholder": "اسم العائلة",
+            "countryPlaceholder": "الدولة",
+            "address1Placeholder": "العنوان 1",
+            "address2Placeholder": "العنوان 2",
+            "cityPlaceholder": "المدينة",
+            "zipCodePlaceholder": "الرمز البريدي",
+            "postalCodePlaceholder": "الرمز البريدي",
+            "selectStatePlaceholder": "اختر الولاية",
+            "selectProvincePlaceholder": "اختر المنطقة",
+            "addressFormValidationError": "يُرجى تعبئة جميع الحقول",
+            "deliveryAddressIdFallback": "عنوان التوصيل {{firstName}} {{lastName}}",
+            "saveButton": "حفظ",
+            "cancelButton": "إلغاء"
+        },
+        "edit": "تعديل",
+        "shipItemsToOneAddress": "شحن المنتجات إلى عنوان واحد",
+        "deliverToMultipleAddresses": "التوصيل إلى عناوين متعددة",
+        "deliveryAddressLabel": "عنوان التوصيل",
+        "quantity": "الكمية",
+        "shippingMultiAddressTitle": "عنوان الشحن",
+        "shippingMultiOptionsTitle": "طريقة الشحن",
+        "noAddressAvailable": "لا يوجد عنوان متاح",
+        "noAddress": "لا يوجد عنوان",
+        "selectAddress": "اختر عنوانًا",
+        "addNewAddress": "إضافة عنوان جديد",
+        "missingAddresses": "يُرجى اختيار عنوان لجميع المنتجات",
+        "continue": "المتابعة إلى خيارات الشحن",
+        "submitting": "جارٍ الإرسال",
+        "shipmentNumber": "الشحنة {{number}}:",
+        "shipmentNumberWithRecipient": "الشحنة {{number}} ← {{name}}",
+        "shippingMethodsForShipment": "طرق الشحن للشحنة {{number}}",
+        "noShipmentsAvailable": "لا توجد شحنات متاحة",
+        "noMethodSelected": "لم يتم اختيار طريقة",
+        "error": "حدث خطأ. حاول مرة أخرى لاحقًا.",
+        "shippingToMultipleLocations": "يتم شحن طلبك إلى مواقع متعددة."
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "clientKey": "otp",
+    "basePath": "/custom/otp/v1",
+    "supportsLocale": false,
+    "orgPrefix": true,
+    "kind": "custom"
+}

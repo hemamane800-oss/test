@@ -1,0 +1,97 @@
+{
+    "deliveryOptions": {
+        "pickupOrDelivery": {
+            "shipToAddress": "الشحن إلى العنوان",
+            "pickUpInStore": "استلام مجاني من",
+            "unavailablePickUpIn": "الاستلام غير متاح في",
+            "selectStore": "اختر متجرًا",
+            "inStockAtStore": "متوفر للاستلام اليوم.",
+            "outOfStockAtStore": "جرّب متجرًا آخر",
+            "storePickup": "الاستلام من المتجر",
+            "storePickupLabel": "استلام",
+            "delivery": "التوصيل",
+            "deliverTo": "التوصيل إلى",
+            "deliverToZip": "التوصيل إلى {{zipCode}}",
+            "deliveryInDays": "يتم التوصيل خلال {{days}} أيام عمل",
+            "estimatedDeliveryInDays": "التوصيل المتوقع: خلال {{days}} أيام عمل",
+            "enterZipPrompt": "أدخل الرمز البريدي لمعرفة موعد التوصيل المتوقع",
+            "pickupUnavailable": "الاستلام غير متاح",
+            "tryAnotherStore": "جرّب متجرًا آخر",
+            "calculatorTitle": "احسب تكلفة الشحن",
+            "calculatorInstructionMessage": "أدخل {{term}} (مثال: {{example}}) لمعرفة موعد التوصيل المتوقع.",
+            "zipPlaceholder": "أدخل {{term}}",
+            "zipAriaLabel": "{{term}}",
+            "calculateButton": "احسب",
+            "calculateAriaLabel": "احسب موعد التوصيل المتوقع",
+            "invalidZipCode": "أدخل {{term}} صالحًا (مثال: {{example}}).",
+            "free": "مجاني",
+            "calculating": "جارٍ الحساب...",
+            "errorFetchingEstimates": "تعذّر الحصول على مواعيد التوصيل الآن. يُرجى المحاولة مرة أخرى.",
+            "retry": "إعادة المحاولة",
+            "shippingCost": "تكلفة الشحن:",
+            "calculatorInstructionMessageNoExample": "أدخل {{term}} لمعرفة موعد التوصيل المتوقع.",
+            "invalidPostalCodeNoExample": "أدخل {{term}} صالحًا.",
+            "postalTerms": {
+                "zip": "الرمز البريدي",
+                "postalCode": "الرمز البريدي",
+                "postcode": "الرمز البريدي",
+                "cap": "CAP",
+                "eircode": "Eircode"
+            }
+        }
+    },
+    "storeInventoryFilter": {
+        "heading": "تسوّق حسب التوفر",
+        "label": "متوفر في {{storeName}}",
+        "inStock": "متوفر",
+        "checkboxAriaLabel": "تصفية المنتجات حسب توفرها في {{storeName}}",
+        "selectStore": "اختر متجرًا",
+        "changeStore": "تغيير المتجر",
+        "openStoreLocator": "افتح محدد المتاجر لـ{{action}}",
+        "selectStoreLink": "اختر متجرًا"
+    },
+    "storePickup": {
+        "title": "تفاصيل الاستلام من المتجر",
+        "pickupLocationTitle": "موقع الاستلام",
+        "changePickupLocation": "تغيير موقع الاستلام",
+        "viewButton": "عرض",
+        "closeButton": "إغلاق",
+        "pickupDetailsTitle": "تفاصيل موقع الاستلام",
+        "phoneLabel": "الهاتف:",
+        "storeHoursTitle": "ساعات عمل المتجر",
+        "pickupLastName": "استلام"
+    },
+    "cart": {
+        "deliveryItemsHeading_one": "التوصيل - {{deliveryCount}} من أصل {{count}} منتج",
+        "deliveryItemsHeading_other": "التوصيل - {{deliveryCount}} من أصل {{count}} منتجات",
+        "pickupStoreInfo": {
+            "pickupHeadingWithCounts_one": "الاستلام من <0>{{storeName}}</0> - {{pickupCount}} من أصل {{count}} منتج",
+            "pickupHeadingWithCounts_other": "الاستلام من <0>{{storeName}}</0> - {{pickupCount}} من أصل {{count}} منتجات",
+            "pickupInStore": "الاستلام من {{storeName}}",
+            "changeStore": "تغيير المتجر",
+            "storeChanged": "تم تغيير متجر الاستلام.",
+            "changeStoreError": "تعذّر تغيير متجر الاستلام",
+            "itemsOutOfStock": "بعض المنتجات غير متوفرة في {{storeName}}. اختر متجرًا آخر.",
+            "missingStoreIdOrInventoryIdError": "معرّف المتجر أو المخزون غير موجود. اختر متجرًا صالحًا."
+        },
+        "deliveryOptionChangeError": "تعذّر تغيير خيار التوصيل. {{error}}",
+        "deliveryOptionProductUnavailable": "تعذّر تحديث خيار التوصيل للمنتج \"{{productName}}\" لعدم توفر كمية كافية من {{quantity}} قطعة. قلّل الكمية أو اختر متجرًا آخر.",
+        "addToCartValidation": {
+            "changeStoreError": "تحتوي سلتك بالفعل على منتج من متجر آخر.",
+            "changeToDeliveryError": "يوجد في سلتك بالفعل منتج محدد للاستلام من المتجر.",
+            "changeToPickupError": "يوجد في سلتك بالفعل منتج محدد للتوصيل.",
+            "mixedPickupDeliveryError": "لا يمكن الجمع بين منتجات الاستلام والتوصيل في المجموعة نفسها."
+        }
+    },
+    "checkout": {
+        "contactInfo": {
+            "continueToPickup": "المتابعة إلى الاستلام"
+        },
+        "pickUp": {
+            "title": "تفاصيل الاستلام من المتجر",
+            "pickupLocationTitle": "موقع الاستلام",
+            "continueToPayment": "المتابعة إلى الدفع",
+            "continueToShipping": "المتابعة إلى الشحن"
+        }
+    }
+}

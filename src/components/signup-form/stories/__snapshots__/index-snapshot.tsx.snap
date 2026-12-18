@@ -1,0 +1,700 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SignupForm stories snapshot > Default story renders and matches snapshot 1`] = `
+<div
+  class="p-8 max-w-md"
+>
+  <div
+    class="w-full max-w-full"
+  >
+    <form
+      class="space-y-4"
+      method="post"
+      novalidate=""
+    >
+      <div
+        class="space-y-1"
+      >
+        <label
+          class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+          data-slot="label"
+          for="signup-mobile"
+        >
+          Enter your mobile number 
+          <span
+            class="text-destructive"
+          >
+            *
+          </span>
+        </label>
+        <div
+          class="flex items-center border-b focus-within:border-foreground border-input"
+          dir="ltr"
+        >
+          <button
+            aria-expanded="false"
+            aria-haspopup="listbox"
+            aria-label="Country code"
+            class="flex h-10 shrink-0 items-center gap-1.5 text-base font-medium"
+            type="button"
+          >
+            <span>
+              +966
+            </span>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down size-4 transition-transform"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.5"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
+          </button>
+          <span
+            aria-hidden="true"
+            class="mx-3 h-5 w-px shrink-0 bg-gray-300"
+          />
+          <input
+            aria-invalid="false"
+            autocomplete="tel-national"
+            class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input w-full bg-transparent py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-10 min-w-0 flex-1 rounded-none border-0 px-0 text-base font-medium !shadow-none focus-visible:ring-0"
+            data-slot="input"
+            id="signup-mobile"
+            inputmode="numeric"
+            placeholder="5X XXX XXXX"
+            type="tel"
+            value=""
+          />
+        </div>
+        <input
+          name="phone"
+          type="hidden"
+          value="+966"
+        />
+      </div>
+      <div
+        class="grid grid-cols-2 gap-4"
+      >
+        <div
+          class="min-w-0 space-y-1"
+        >
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+            data-slot="label"
+            for="signup-firstName"
+          >
+            First Name 
+            <span
+              class="text-destructive"
+            >
+              *
+            </span>
+          </label>
+          <input
+            aria-invalid="false"
+            autocomplete="given-name"
+            class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+            data-slot="input"
+            id="signup-firstName"
+            name="firstName"
+            placeholder="First name"
+            value=""
+          />
+        </div>
+        <div
+          class="min-w-0 space-y-1"
+        >
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+            data-slot="label"
+            for="signup-lastName"
+          >
+            Last Name 
+            <span
+              class="text-destructive"
+            >
+              *
+            </span>
+          </label>
+          <input
+            aria-invalid="false"
+            autocomplete="family-name"
+            class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+            data-slot="input"
+            id="signup-lastName"
+            name="lastName"
+            placeholder="Last name"
+            value=""
+          />
+        </div>
+      </div>
+      <div
+        class="space-y-1"
+      >
+        <label
+          class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+          data-slot="label"
+          for="signup-email"
+        >
+          Email Address 
+          <span
+            class="text-destructive"
+          >
+            *
+          </span>
+        </label>
+        <input
+          aria-invalid="false"
+          autocomplete="email"
+          class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+          data-slot="input"
+          id="signup-email"
+          name="email"
+          placeholder="name@example.com"
+          type="email"
+          value=""
+        />
+      </div>
+      <div
+        class="space-y-1 pt-1"
+      >
+        <div
+          class="flex items-start gap-2"
+        >
+          <input
+            class="mt-[2px] size-3 shrink-0 cursor-pointer accent-black"
+            id="signup-acceptTerms"
+            name="acceptedTerms"
+            type="checkbox"
+            value="true"
+          />
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 cursor-pointer text-[9px] font-normal leading-relaxed text-muted-foreground"
+            data-slot="label"
+            for="signup-acceptTerms"
+          >
+            I agree to the
+             
+            <a
+              class="text-blue-700 hover:underline"
+              href="/terms"
+            >
+              Terms and Conditions
+            </a>
+             
+            and the
+             
+            <a
+              class="text-blue-700 hover:underline"
+              href="/privacy"
+            >
+              Privacy Policy
+            </a>
+            .
+          </label>
+        </div>
+      </div>
+      <button
+        aria-busy="false"
+        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium transition-all disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive bg-primary hover:bg-primary/90 px-4 py-2 has-[>svg]:px-3 h-11 w-full [--ui-radius:var(--radius-md)] text-black disabled:opacity-100 !bg-gray-200 hover:!bg-gray-200 active:!bg-gray-200 disabled:!bg-gray-200 disabled:!text-muted-foreground"
+        data-size="default"
+        data-slot="button"
+        data-variant="default"
+        disabled=""
+        type="submit"
+      >
+        Send code
+      </button>
+    </form>
+    <p
+      class="mt-3 text-center text-xs"
+    >
+      Already have an account?
+       
+      <button
+        class="font-medium text-pink-600 hover:underline"
+        type="button"
+      >
+        Log in
+      </button>
+    </p>
+  </div>
+</div>
+`;
+
+exports[`SignupForm stories snapshot > PasswordlessSignup story renders and matches snapshot 1`] = `
+<div
+  class="p-8 max-w-md"
+>
+  <div
+    class="w-full max-w-full"
+  >
+    <form
+      class="space-y-4"
+      method="post"
+      novalidate=""
+    >
+      <div
+        class="space-y-1"
+      >
+        <label
+          class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+          data-slot="label"
+          for="signup-mobile"
+        >
+          Enter your mobile number 
+          <span
+            class="text-destructive"
+          >
+            *
+          </span>
+        </label>
+        <div
+          class="flex items-center border-b focus-within:border-foreground border-input"
+          dir="ltr"
+        >
+          <button
+            aria-expanded="false"
+            aria-haspopup="listbox"
+            aria-label="Country code"
+            class="flex h-10 shrink-0 items-center gap-1.5 text-base font-medium"
+            type="button"
+          >
+            <span>
+              +966
+            </span>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down size-4 transition-transform"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.5"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
+          </button>
+          <span
+            aria-hidden="true"
+            class="mx-3 h-5 w-px shrink-0 bg-gray-300"
+          />
+          <input
+            aria-invalid="false"
+            autocomplete="tel-national"
+            class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input w-full bg-transparent py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-10 min-w-0 flex-1 rounded-none border-0 px-0 text-base font-medium !shadow-none focus-visible:ring-0"
+            data-slot="input"
+            id="signup-mobile"
+            inputmode="numeric"
+            placeholder="5X XXX XXXX"
+            type="tel"
+            value=""
+          />
+        </div>
+        <input
+          name="phone"
+          type="hidden"
+          value="+966"
+        />
+      </div>
+      <div
+        class="grid grid-cols-2 gap-4"
+      >
+        <div
+          class="min-w-0 space-y-1"
+        >
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+            data-slot="label"
+            for="signup-firstName"
+          >
+            First Name 
+            <span
+              class="text-destructive"
+            >
+              *
+            </span>
+          </label>
+          <input
+            aria-invalid="false"
+            autocomplete="given-name"
+            class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+            data-slot="input"
+            id="signup-firstName"
+            name="firstName"
+            placeholder="First name"
+            value=""
+          />
+        </div>
+        <div
+          class="min-w-0 space-y-1"
+        >
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+            data-slot="label"
+            for="signup-lastName"
+          >
+            Last Name 
+            <span
+              class="text-destructive"
+            >
+              *
+            </span>
+          </label>
+          <input
+            aria-invalid="false"
+            autocomplete="family-name"
+            class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+            data-slot="input"
+            id="signup-lastName"
+            name="lastName"
+            placeholder="Last name"
+            value=""
+          />
+        </div>
+      </div>
+      <div
+        class="space-y-1"
+      >
+        <label
+          class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+          data-slot="label"
+          for="signup-email"
+        >
+          Email Address 
+          <span
+            class="text-destructive"
+          >
+            *
+          </span>
+        </label>
+        <input
+          aria-invalid="false"
+          autocomplete="email"
+          class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+          data-slot="input"
+          id="signup-email"
+          name="email"
+          placeholder="name@example.com"
+          type="email"
+          value=""
+        />
+      </div>
+      <div
+        class="space-y-1 pt-1"
+      >
+        <div
+          class="flex items-start gap-2"
+        >
+          <input
+            class="mt-[2px] size-3 shrink-0 cursor-pointer accent-black"
+            id="signup-acceptTerms"
+            name="acceptedTerms"
+            type="checkbox"
+            value="true"
+          />
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 cursor-pointer text-[9px] font-normal leading-relaxed text-muted-foreground"
+            data-slot="label"
+            for="signup-acceptTerms"
+          >
+            I agree to the
+             
+            <a
+              class="text-blue-700 hover:underline"
+              href="/terms"
+            >
+              Terms and Conditions
+            </a>
+             
+            and the
+             
+            <a
+              class="text-blue-700 hover:underline"
+              href="/privacy"
+            >
+              Privacy Policy
+            </a>
+            .
+          </label>
+        </div>
+      </div>
+      <button
+        aria-busy="false"
+        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium transition-all disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive bg-primary hover:bg-primary/90 px-4 py-2 has-[>svg]:px-3 h-11 w-full [--ui-radius:var(--radius-md)] text-black disabled:opacity-100 !bg-gray-200 hover:!bg-gray-200 active:!bg-gray-200 disabled:!bg-gray-200 disabled:!text-muted-foreground"
+        data-size="default"
+        data-slot="button"
+        data-variant="default"
+        disabled=""
+        type="submit"
+      >
+        Send code
+      </button>
+    </form>
+    <p
+      class="mt-3 text-center text-xs"
+    >
+      Already have an account?
+       
+      <button
+        class="font-medium text-pink-600 hover:underline"
+        type="button"
+      >
+        Log in
+      </button>
+    </p>
+  </div>
+</div>
+`;
+
+exports[`SignupForm stories snapshot > WithError story renders and matches snapshot 1`] = `
+<div
+  class="p-8 max-w-md"
+>
+  <div
+    class="w-full max-w-full"
+  >
+    <form
+      class="space-y-4"
+      method="post"
+      novalidate=""
+    >
+      <div
+        class="space-y-1"
+      >
+        <label
+          class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+          data-slot="label"
+          for="signup-mobile"
+        >
+          Enter your mobile number 
+          <span
+            class="text-destructive"
+          >
+            *
+          </span>
+        </label>
+        <div
+          class="flex items-center border-b focus-within:border-foreground border-input"
+          dir="ltr"
+        >
+          <button
+            aria-expanded="false"
+            aria-haspopup="listbox"
+            aria-label="Country code"
+            class="flex h-10 shrink-0 items-center gap-1.5 text-base font-medium"
+            type="button"
+          >
+            <span>
+              +966
+            </span>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down size-4 transition-transform"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.5"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
+          </button>
+          <span
+            aria-hidden="true"
+            class="mx-3 h-5 w-px shrink-0 bg-gray-300"
+          />
+          <input
+            aria-invalid="false"
+            autocomplete="tel-national"
+            class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input w-full bg-transparent py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-10 min-w-0 flex-1 rounded-none border-0 px-0 text-base font-medium !shadow-none focus-visible:ring-0"
+            data-slot="input"
+            id="signup-mobile"
+            inputmode="numeric"
+            placeholder="5X XXX XXXX"
+            type="tel"
+            value=""
+          />
+        </div>
+        <input
+          name="phone"
+          type="hidden"
+          value="+966"
+        />
+        <p
+          class="text-[10px] leading-tight text-destructive"
+          role="alert"
+        >
+          Email address is already registered. Please use a different email or try logging in.
+        </p>
+      </div>
+      <div
+        class="grid grid-cols-2 gap-4"
+      >
+        <div
+          class="min-w-0 space-y-1"
+        >
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+            data-slot="label"
+            for="signup-firstName"
+          >
+            First Name 
+            <span
+              class="text-destructive"
+            >
+              *
+            </span>
+          </label>
+          <input
+            aria-invalid="false"
+            autocomplete="given-name"
+            class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+            data-slot="input"
+            id="signup-firstName"
+            name="firstName"
+            placeholder="First name"
+            value=""
+          />
+        </div>
+        <div
+          class="min-w-0 space-y-1"
+        >
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+            data-slot="label"
+            for="signup-lastName"
+          >
+            Last Name 
+            <span
+              class="text-destructive"
+            >
+              *
+            </span>
+          </label>
+          <input
+            aria-invalid="false"
+            autocomplete="family-name"
+            class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+            data-slot="input"
+            id="signup-lastName"
+            name="lastName"
+            placeholder="Last name"
+            value=""
+          />
+        </div>
+      </div>
+      <div
+        class="space-y-1"
+      >
+        <label
+          class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 text-[10px] font-normal text-muted-foreground"
+          data-slot="label"
+          for="signup-email"
+        >
+          Email Address 
+          <span
+            class="text-destructive"
+          >
+            *
+          </span>
+        </label>
+        <input
+          aria-invalid="false"
+          autocomplete="email"
+          class="file:text-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 w-full min-w-0 py-1 shadow-ui transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-8 rounded-none border-0 border-b bg-transparent px-0 text-xs shadow-none placeholder:text-muted-foreground/60 focus-visible:ring-0 border-input"
+          data-slot="input"
+          id="signup-email"
+          name="email"
+          placeholder="name@example.com"
+          type="email"
+          value=""
+        />
+      </div>
+      <div
+        class="space-y-1 pt-1"
+      >
+        <div
+          class="flex items-start gap-2"
+        >
+          <input
+            class="mt-[2px] size-3 shrink-0 cursor-pointer accent-black"
+            id="signup-acceptTerms"
+            name="acceptedTerms"
+            type="checkbox"
+            value="true"
+          />
+          <label
+            class="flex items-center gap-2 select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 cursor-pointer text-[9px] font-normal leading-relaxed text-muted-foreground"
+            data-slot="label"
+            for="signup-acceptTerms"
+          >
+            I agree to the
+             
+            <a
+              class="text-blue-700 hover:underline"
+              href="/terms"
+            >
+              Terms and Conditions
+            </a>
+             
+            and the
+             
+            <a
+              class="text-blue-700 hover:underline"
+              href="/privacy"
+            >
+              Privacy Policy
+            </a>
+            .
+          </label>
+        </div>
+      </div>
+      <button
+        aria-busy="false"
+        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-ui text-sm font-medium transition-all disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive bg-primary hover:bg-primary/90 px-4 py-2 has-[>svg]:px-3 h-11 w-full [--ui-radius:var(--radius-md)] text-black disabled:opacity-100 !bg-gray-200 hover:!bg-gray-200 active:!bg-gray-200 disabled:!bg-gray-200 disabled:!text-muted-foreground"
+        data-size="default"
+        data-slot="button"
+        data-variant="default"
+        disabled=""
+        type="submit"
+      >
+        Send code
+      </button>
+    </form>
+    <p
+      class="mt-3 text-center text-xs"
+    >
+      Already have an account?
+       
+      <button
+        class="font-medium text-pink-600 hover:underline"
+        type="button"
+      >
+        Log in
+      </button>
+    </p>
+  </div>
+</div>
+`;

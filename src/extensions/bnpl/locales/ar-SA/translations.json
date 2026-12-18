@@ -1,0 +1,10 @@
+{
+    "inlineMessage": "ادفع {{paymentCount}} دفعات دون فوائد بقيمة <bold>{{installment}}</bold>.",
+    "learnMoreLabel": "اعرف المزيد",
+    "learnMore": {
+        "title": "ادفع {{paymentCount}} دفعات دون فوائد",
+        "summary": "قسّم قيمة مشترياتك البالغة {{totalAmount}} إلى {{paymentCount}} دفعات دون التأثير في درجتك الائتمانية أو دفع رسوم تأخير.",
+        "paymentScheduleHeading": "جدول الدفعات",
+        "howItWorksHeading": "كيف تعمل الخدمة"
+    }
+}

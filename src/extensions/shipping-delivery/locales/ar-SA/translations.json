@@ -1,0 +1,31 @@
+{
+    "cardTitle": "موعد التوصيل المتوقع",
+    "shippingOptionsOnlyHeading": "خيارات الشحن",
+    "free": "مجاني",
+    "deliverTo": "التوصيل إلى <postalCode>{{postalCode}}</postalCode>",
+    "changeDestination": "تغيير الوجهة",
+    "changeDestinationAriaLabel": "تغيير الوجهة: {{postalCode}}",
+    "arrivalMessage": "يصل {{deliveryWindow}}",
+    "estimatedArrivalMessage": "موعد الوصول المتوقع {{deliveryWindow}}",
+    "shippingCost": "تكلفة الشحن:",
+    "postalTerms": {
+        "zip": "الرمز البريدي",
+        "postalCode": "الرمز البريدي",
+        "postcode": "الرمز البريدي",
+        "cap": "CAP",
+        "eircode": "Eircode"
+    },
+    "postalCodePlaceholder": "أدخل الرمز البريدي...",
+    "postalCodePlaceholderExample": "أدخل {{term}} (مثال: {{example}})",
+    "postalCodeInstructions": "أدخل {{term}} (مثال: {{example}}) لمعرفة مواعيد التوصيل المتوقعة.",
+    "postalCodeInstructionsNoExample": "أدخل {{term}} لمعرفة مواعيد التوصيل المتوقعة.",
+    "postalCodeInvalid": "أدخل {{term}} صالحًا (مثال: {{example}}).",
+    "postalCodeInvalidNoExample": "أدخل {{term}} صالحًا.",
+    "deliveryDatesUnavailable": "مواعيد التوصيل غير متاحة. اطّلع على الخيارات والتكاليف عند إتمام الشراء.",
+    "moreDeliveryOptions": "المزيد من خيارات التوصيل",
+    "viewAllShippingOptions": "عرض جميع خيارات الشحن",
+    "openingDeliveryOptions": "جارٍ فتح خيارات التوصيل...",
+    "calculateButton": "احسب",
+    "calculateAriaLabel": "احسب موعد التوصيل المتوقع",
+    "calculating": "جارٍ الحساب..."
+}
